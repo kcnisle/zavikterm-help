@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Text editor · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html" aria-current="page">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="text-editor">Text editor</h1>
+<p>The text editor opens, changes and saves a text file on this computer: a script, a settings
+file, a note. It is in the Tools list, under <strong>Office</strong>.</p>
+<p>What all tools share is on <a href="tools.html">The Tools list</a>. To edit a file that is on a server, use
+the <a href="files.html#editing-a-text-file">Files list</a> instead.</p>
+<p><img src="pictures/tool-editor.png" alt="A small script open in the text editor, with coloured text and line numbers" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">A script in the text editor, with line numbers on the left and the status line along the bottom.</span></p>
+<h2 id="opening-and-saving">Opening and saving</h2>
+<ul>
+<li><strong>New</strong> starts an empty file, called <code>Untitled</code> until you save it.</li>
+<li><strong>Open…</strong> shows the system&#39;s Open box.</li>
+<li><strong>Save</strong> (<code>Ctrl+S</code>) writes your changes to the file. For a new file it asks where to put it
+first. It is greyed out while there is nothing new to save.</li>
+<li><strong>Save As…</strong> saves the text under another name or in another folder.</li>
+</ul>
+<p>The file&#39;s name is at the right end of the button row, with <strong>● unsaved</strong> in amber while it
+holds changes you have not saved.</p>
+<p>The editor takes text files of up to 1 MB. A file that is larger, or is not text, is not
+opened, and a red line at the bottom says why. If the text grows past 1 MB while you work, it
+cannot be saved here, and the bottom line says so.</p>
+<p>A file keeps its own kind of line ending. A new file gets this computer&#39;s kind.</p>
+<h2 id="colours-and-the-status-line">Colours and the status line</h2>
+<p>The editor colours the text to suit the kind of file, which it tells from the file&#39;s name: a
+name ending in <code>.json</code>, <code>.py</code> or <code>.sh</code>, for example. A name it does not know is shown as plain
+text, without colours. A new file therefore gets its colours once it is saved under a name.</p>
+<p>The status line along the bottom shows, on the right:</p>
+<ul>
+<li><strong>Ln</strong> and <strong>Col</strong>: the line and column the cursor is on;</li>
+<li>the kind of file the colours were chosen for, or <strong>Plain text</strong>;</li>
+<li>how many lines and bytes the text has;</li>
+<li>the line endings: <strong>CRLF (Windows)</strong> or <strong>LF</strong>.</li>
+</ul>
+<p>On the left it says what happened last: <strong>Saved.</strong> in green, or a problem in red.</p>
+<h2 id="typing-finding-and-replacing">Typing, finding and replacing</h2>
+<ul>
+<li><code>Tab</code> inserts a tab character. It is never turned into spaces.</li>
+<li><code>Ctrl+F</code> opens a find box over the text. <code>Ctrl+H</code> opens it with a second line for the
+replacement.</li>
+<li>ZavikTerm&#39;s own <code>Ctrl+Shift</code> shortcuts keep working while you type here. They are listed
+under <a href="shortcuts.html">Keyboard shortcuts</a>.</li>
+</ul>
+<h2 id="the-edit-and-view-menus">The Edit and View menus</h2>
+<p><strong>Edit</strong> and <strong>View</strong> in the button row each drop a menu. Some useful entries in <strong>Edit</strong>:</p>
+<ul>
+<li><strong>Go to Line…</strong> jumps to a line by its number.</li>
+<li><strong>UPPERCASE</strong>, <strong>lowercase</strong> and <strong>Title Case</strong> change the selected text.</li>
+<li><strong>Sort Lines A to Z</strong> and <strong>Delete Duplicate Lines</strong>.</li>
+<li><strong>Format Document</strong> tidies the layout of the whole file. It works for JSON, CSS, HTML,
+JavaScript and TypeScript, and is greyed out for anything else.</li>
+<li><strong>All commands…</strong> (<code>F1</code>) lists every command the editor has.</li>
+</ul>
+<p>In <strong>View</strong>, <strong>Word Wrap</strong>, <strong>Minimap</strong> and <strong>Show Whitespace</strong> are switches, with a tick while
+they are on. They are not remembered once the editor is closed. <strong>Larger Text</strong>, <strong>Smaller
+Text</strong> and <strong>Reset Text Size</strong> change the size of the letters.</p>
+<h2 id="the-right-click-menu">The right-click menu</h2>
+<p>Right-click in the text for <strong>Cut</strong>, <strong>Copy</strong>, <strong>Paste</strong> and <strong>Select All</strong>. <strong>Cut</strong> and
+<strong>Copy</strong> are greyed out while nothing is selected. If the clipboard holds no text, a message
+says that nothing was pasted.</p>
+<h2 id="when-the-file-changed-on-disk">When the file changed on disk</h2>
+<p>If another program changed the file after you opened it, <strong>Save</strong> does not write. An amber
+line at the bottom says so and offers two buttons:</p>
+<ul>
+<li><strong>Keep editing</strong> saves nothing. Your text stays in the editor.</li>
+<li><strong>Overwrite anyway</strong> saves your text over the other program&#39;s changes.</li>
+</ul>
+<p>To keep both, use <strong>Save As…</strong> to save yours under another name.
+<a href="tool-compare.html">File compare</a> then shows where the two differ.</p>
+<h2 id="unsaved-changes">Unsaved changes</h2>
+<p><strong>New</strong>, <strong>Open…</strong>, closing the tab and popping the editor out all ask first while there are
+unsaved changes: <strong>Save</strong>, <strong>Don&#39;t save</strong> or <strong>Cancel</strong>. After <strong>Save</strong>, the action goes ahead
+only once the file is really saved.</p>
+<p>A pop-out carries the file along, and so does docking it back. The file is opened again from
+disk, which is why unsaved changes are settled first.</p>
+<blockquote>
+<p><strong>Closing ZavikTerm does not offer to save.</strong> Its question names the file that has unsaved
+changes. Click <strong>Cancel</strong> there and save first if you want to keep them.</p>
+</blockquote>
+<h2 id="open-in-vs-code">Open in VS Code</h2>
+<p>This button is there only when VS Code is installed on this computer. It opens the file in
+VS Code, in a window of its own, and ZavikTerm&#39;s editor stays open.</p>
+<p>VS Code reads the file from disk, so unsaved changes are settled first, and the button is
+greyed out for a new file that has not been saved yet.</p>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-packages.html"><span>Previous</span>Package manager</a><a class="site-step site-step-next" href="tool-compare.html"><span>Next</span>File compare</a></div>
+</main>
+</div>
+</body>
+</html>

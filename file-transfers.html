@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Copying files to and from a server · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html" aria-current="page">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Files on a server</p>
+<article class="help-page">
+<h1 id="copying-files-to-and-from-a-server">Copying files to and from a server</h1>
+<p>Copying happens in the <a href="files.html">Files list</a>, with a server&#39;s tab in front. Open the folder
+on the server that you want to copy into or out of first.</p>
+<h2 id="from-this-computer-to-the-server-upload">From this computer to the server (upload)</h2>
+<p>Any of these:</p>
+<ul>
+<li>Click <strong>Upload files</strong> and pick one or more files.</li>
+<li>Click <strong>Upload folder</strong> and pick a folder. Everything inside it goes too.</li>
+<li><strong>Drag</strong> files or folders from your desktop or file manager and drop them on the list.</li>
+</ul>
+<p>They are copied into the folder the list is showing.</p>
+<h2 id="from-the-server-to-this-computer-download">From the server to this computer (download)</h2>
+<ol>
+<li>Select what you want in the list. Hold <code>Ctrl</code> or <code>Shift</code> while clicking to select more
+than one.</li>
+<li>Click <strong>Download</strong>, or right-click and click <strong>Download…</strong>.</li>
+<li>Choose the folder on this computer to put them in.</li>
+</ol>
+<p>A folder is downloaded with everything inside it.</p>
+<blockquote>
+<p>Dragging files out of the list onto the desktop is not possible. Use <strong>Download</strong>.</p>
+</blockquote>
+<h2 id="watching-a-transfer">Watching a transfer</h2>
+<p>Transfers appear under the heading <strong>Transfers</strong> at the bottom of the Files list, each with
+its progress.</p>
+<ul>
+<li>They run <strong>one at a time</strong>, in the order you started them. The others wait their turn.</li>
+<li><strong>Cancel</strong> stops one. A cancelled or failed transfer leaves nothing half-written behind,
+and never damages a file it was going to replace.</li>
+<li><strong>Clear finished</strong> tidies away the ones that are done, failed or cancelled.</li>
+</ul>
+<p>When an upload finishes, the list shows the new file by itself.</p>
+<p>You can go on working in the terminal while files are copied. Closing the tab, or ZavikTerm,
+while transfers are still running asks first, because closing cancels them.</p>
+<h2 id="when-a-name-already-exists">When a name already exists</h2>
+<p>If something of the same name is already there, ZavikTerm asks before anything is copied:</p>
+<ul>
+<li><strong>Overwrite</strong> replaces the file. For a folder it merges: files of the same name are
+replaced and everything else in the folder stays.</li>
+<li><strong>Skip</strong> leaves that one out and carries on with the rest.</li>
+<li><strong>Cancel all</strong> copies nothing.</li>
+</ul>
+<p>When more than one name clashes, tick <strong>Do the same for the others that already exist</strong> to
+answer once for all of them.</p>
+<h2 id="file-dates">File dates</h2>
+<p>A copied file normally gets the date and time of the copy. To keep each file&#39;s own
+&quot;modified&quot; date instead, switch on <strong>Keep file dates in transfers</strong> in <strong>Settings</strong> on the
+<a href="settings-ssh.html"><strong>SSH</strong> tab</a>.</p>
+<h2 id="names-windows-cannot-use">Names Windows cannot use</h2>
+<p>Linux allows file names that Windows does not. When you download to a Windows computer:</p>
+<ul>
+<li>characters Windows forbids in a name, such as <code>:</code> and <code>?</code>, become <code>_</code>;</li>
+<li>a name Windows reserves, such as <code>CON</code> or <code>NUL</code>, gets a <code>_</code> in front.</li>
+</ul>
+<p>If two files on the server would end up with the same name on this computer, for example
+<code>Notes.txt</code> and <code>notes.txt</code>, the download stops and tells you, so that neither silently
+replaces the other.</p>
+<h2 id="if-a-transfer-fails">If a transfer fails</h2>
+<p>The transfer&#39;s line says why. The usual reasons:</p>
+<ul>
+<li><strong>Permission denied.</strong> The user you are logged in as may not write to that folder on the
+server. Choose another folder, or log in as a user who may.</li>
+<li><strong>No space left.</strong> The disk at the receiving end is full.</li>
+<li><strong>The connection ended.</strong> Click <strong>Reconnect</strong> in the server&#39;s tab and start the transfer
+again.</li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="files.html"><span>Previous</span>The Files list</a><a class="site-step site-step-next" href="tools.html"><span>Next</span>The Tools list</a></div>
+</main>
+</div>
+</body>
+</html>

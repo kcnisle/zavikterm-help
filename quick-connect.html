@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quick Connect and quick search · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html" aria-current="page">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Sessions</p>
+<article class="help-page">
+<h1 id="quick-connect-and-quick-search">Quick Connect and quick search</h1>
+<p>Two ways to get to a server without hunting through the list.</p>
+<h2 id="quick-connect-a-server-you-have-not-saved">Quick Connect: a server you have not saved</h2>
+<p>The box at the top of the Sessions list connects to a server straight away, without saving it
+first.</p>
+<p><img src="pictures/quick-connect.png" alt="The Quick Connect box at the top of the sidebar, with a user and server typed in" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">Quick Connect, with a user and a server typed in.</span></p>
+<ol>
+<li>Click in the <strong>Quick Connect</strong> box.</li>
+<li>Type the user, an <code>@</code>, and the server: for example <code>admin@192.168.1.20</code>.</li>
+<li>Press <code>Enter</code>.</li>
+</ol>
+<p>If the server listens on a port other than 22, add a colon and the port:
+<code>admin@192.168.1.20:2222</code>.</p>
+<p>ZavikTerm then goes through the same steps as for a saved session: the
+<a href="host-keys.html">host key check</a> first, then the <a href="ssh-login.html">login</a>.</p>
+<blockquote>
+<p><strong>Leaving out the user.</strong> If you always log in with the same name, set it once as the
+default login name in <strong>Settings</strong> on the <a href="settings-ssh.html"><strong>SSH</strong> tab</a>. After that the server alone is
+enough: <code>192.168.1.20</code>.</p>
+</blockquote>
+<p>Each server you reach this way is remembered, the ten most recent, so you can go back to it
+from the quick search. Only the user, the server and the port are kept, never a password.</p>
+<h2 id="quick-search-a-server-you-have-saved">Quick search: a server you have saved</h2>
+<p>Quick search finds a saved session by any part of its name.</p>
+<p><img src="pictures/quick-search.png" alt="The quick search box with a word typed and two sessions found" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">Quick search after typing a word.</span></p>
+<ol>
+<li>Press <code>Ctrl+Shift+P</code>, or click <strong>Search</strong> in the icon row or above the Sessions list.</li>
+<li>Type a few letters of the name.</li>
+<li>Press <code>Enter</code> to open the first one, or use the arrow keys to choose another first.</li>
+</ol>
+<p>Press <code>Esc</code> to close the box without opening anything.</p>
+<p>Under your saved sessions the box also lists <strong>Recent quick connects</strong>. Click one to connect
+to it again. The <code>×</code> beside it makes ZavikTerm forget it.</p>
+<h2 id="which-to-use">Which to use</h2>
+<table>
+<thead>
+<tr>
+<th>You want to…</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>reach a server once, or try an address</td>
+<td>Quick Connect</td>
+</tr>
+<tr>
+<td>open a server you use often</td>
+<td><a href="saved-sessions.html">save it</a>, then quick search or a double-click</td>
+</tr>
+<tr>
+<td>keep a server one click away</td>
+<td><a href="home-tab.html">pin it to the Home page</a></td>
+</tr>
+</tbody></table>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="saved-sessions.html"><span>Previous</span>Saved sessions</a><a class="site-step site-step-next" href="ssh-login.html"><span>Next</span>Logging in to a server</a></div>
+</main>
+</div>
+</body>
+</html>

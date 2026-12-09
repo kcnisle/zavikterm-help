@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Backup and restore · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html" aria-current="page">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Settings</p>
+<article class="help-page">
+<h1 id="backup-and-restore">Backup and restore</h1>
+<p>A <strong>backup</strong> is one file that holds what you have set up in ZavikTerm. Keep one in case this
+computer fails, or use it to carry your setup to another computer.</p>
+<p>Both jobs are on the <strong>Backup</strong> tab, the last tab of the Settings box. Click <strong>Settings</strong> in
+the icon row, then <strong>Backup</strong>.</p>
+<p><img src="pictures/settings-backup.png" alt="The Backup tab of the Settings box, with its two buttons and the notes under them" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Backup tab: one button writes a backup file, the other restores from one.</span></p>
+<h2 id="what-a-backup-holds">What a backup holds</h2>
+<ul>
+<li>your <a href="saved-sessions.html">saved sessions</a> and their folders;</li>
+<li>every setting, those of the Servers tool included;</li>
+<li>your <a href="macros.html">macros</a>;</li>
+<li>your SSH tunnels and Wake on LAN devices;</li>
+<li>the Quick Connect list.</li>
+</ul>
+<h2 id="what-is-never-in-a-backup">What is never in a backup</h2>
+<ul>
+<li><strong>Passwords and key passphrases.</strong> They exist only in the operating system&#39;s credential
+store. See <a href="settings-passwords.html">Saved passwords</a>.</li>
+<li><strong>Private key files.</strong> A session records only where its key file is.</li>
+<li><strong>The list of servers this computer trusts.</strong> Trust is never taken from a file, or a file
+would be a way round the <a href="host-keys.html">host key check</a>.</li>
+</ul>
+<blockquote>
+<p><strong>The file is not encrypted.</strong> It is plain text that anyone can open and read, and macros
+are in it exactly as they were recorded. Keep it somewhere private.</p>
+</blockquote>
+<h2 id="making-a-backup">Making a backup</h2>
+<ol>
+<li>Click <strong>Back up to a file…</strong>.</li>
+<li>Choose where to save it. The name offered carries the date, such as
+<code>ZavikTerm-backup-2026-12-06.zavikbackup</code>.</li>
+</ol>
+<p>A line under the button then says <strong>Backed up</strong>, where the file went and what is in it. If the
+file could not be written, a red line says why.</p>
+<h2 id="restoring">Restoring</h2>
+<p>Click <strong>Restore from a file…</strong> and pick a backup file. The Settings box closes and the
+<strong>Restore from a backup</strong> box opens. It has read and checked the file. Nothing has changed
+yet.</p>
+<p><img src="pictures/restore-box.png" alt="The Restore from a backup box, listing how many sessions, folders, settings and macros the chosen file holds" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Restore from a backup box shows what is in the file before anything is replaced.</span></p>
+<p>The box shows the file, when and on which system it was made, and under <strong>In this backup</strong> a
+count of each kind of thing it holds. Then choose:</p>
+<ul>
+<li><strong>Replace and restart</strong>, in red, does the restore.</li>
+<li><strong>Cancel</strong> changes nothing.</li>
+<li><strong>Choose another file…</strong> picks a different backup.</li>
+</ul>
+<blockquote>
+<p><strong>A restore replaces. It does not merge.</strong> Your saved sessions, folders, settings, macros,
+tunnels, Wake on LAN devices and Quick Connect list are all replaced by the file&#39;s. A saved
+session that is not in the backup is removed, and its saved password is forgotten.</p>
+</blockquote>
+<p>Two things stay exactly as they are on this computer: the passwords of sessions that are in
+both, and the servers this computer trusts.</p>
+<h3 id="the-safety-copy">The safety copy</h3>
+<p>Just before anything is replaced, ZavikTerm writes a backup of what you have now into its own
+data folder, and the box tells you where. The newest five are kept. To undo a restore, restore
+the safety copy. Passwords that were forgotten do not come back that way. If the safety copy
+cannot be written, the restore does not happen.</p>
+<h3 id="the-restart">The restart</h3>
+<p>After the restore the box has one button, <strong>Restart ZavikTerm</strong>, and cannot be put away any
+other way, because the window still shows the old data. The restart ends every open session,
+so finish what you are doing before you restore.</p>
+<h2 id="restoring-on-another-computer">Restoring on another computer</h2>
+<ul>
+<li><strong>Passwords are asked again.</strong> Each session asks once, and keeps what you type if it has
+<strong>Remember</strong> ticked.</li>
+<li><strong>Servers are asked about again.</strong> You get the first-time host key question for each one.</li>
+<li><strong>Paths may need changing.</strong> When the backup was made on the other kind of system, say
+Windows and now Linux, the box adds a line to say so. The places of key files and the start
+folder of local shells are the other computer&#39;s.</li>
+</ul>
+<h2 id="a-file-that-is-refused">A file that is refused</h2>
+<p>A file that cannot be restored is refused in the same box, with the reason and the words
+<strong>Nothing was changed.</strong> This happens when the file is not a ZavikTerm backup, is damaged or
+was edited into something ZavikTerm would not accept, is larger than 32 MB, or was made by a
+newer ZavikTerm. For the last, update ZavikTerm and restore again.</p>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="settings-passwords.html">Saved passwords</a></li>
+<li><a href="macros.html">Macros</a></li>
+<li><a href="settings.html">The Settings box</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="settings-passwords.html"><span>Previous</span>Saved passwords</a><a class="site-step site-step-next" href="shortcuts.html"><span>Next</span>Keyboard shortcuts</a></div>
+</main>
+</div>
+</body>
+</html>

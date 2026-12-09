@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>General settings · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html" aria-current="page">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Settings</p>
+<article class="help-page">
+<h1 id="general-settings">General settings</h1>
+<p>The <strong>General</strong> tab of the <a href="settings.html">Settings box</a> holds the choices about starting:
+which shell, in which folder, and what ZavikTerm shows first.</p>
+<p><img src="pictures/settings-general.png" alt="The General tab of the Settings box with its six settings" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The General tab.</span></p>
+<h2 id="shell-that-opens">Shell that + opens</h2>
+<p><strong>Shell that + opens</strong> is the shell a new tab starts when you click the <code>+</code> after the last tab
+or press <code>Ctrl+Shift+T</code>. The list holds every shell ZavikTerm found on this computer.</p>
+<p>To begin with it is PowerShell 7 if you have it, otherwise Windows PowerShell. On Linux it is
+your login shell. A change applies to the next tab you open.</p>
+<p>Right-clicking a shell button and clicking <strong>Use for +</strong> makes the same choice. See
+<a href="terminals.html#choosing-the-shell-that-opens">Opening a terminal on this computer</a>.</p>
+<h2 id="start-folder-of-local-shells">Start folder of local shells</h2>
+<p><strong>Start folder of local shells</strong> is the folder a terminal on this computer starts in.</p>
+<ul>
+<li>Type a folder into the box, or click <strong>Browse…</strong> and pick one.</li>
+<li><strong>Home folder</strong> empties the box again.</li>
+</ul>
+<p>An empty box means your home folder, which is how it starts. The choice applies to the next
+local shell you open, in a tab or in a split area. Shells already open stay where they are.</p>
+<p>If the folder is later deleted or renamed, shells start in your home folder again, without a
+message.</p>
+<h2 id="at-start-up-open">At start-up, open</h2>
+<p><strong>At start-up, open</strong> decides what is in front when ZavikTerm starts.</p>
+<ul>
+<li><strong>A terminal (the shell + opens)</strong>: a local terminal, ready to type in. This is how it
+starts.</li>
+<li><strong>The Home tab</strong>: the Home page, with no tab open yet.</li>
+</ul>
+<p>The Home tab is there either way, first in the tab row. The choice applies the next time you
+start ZavikTerm. See <a href="home-tab.html#starting-on-the-home-page">The Home tab</a>.</p>
+<h2 id="new-tabs-open">New tabs open</h2>
+<p><strong>New tabs open</strong> decides where a new tab goes in the tab row.</p>
+<ul>
+<li><strong>At the end of the row</strong>: after the last tab. This is how it starts.</li>
+<li><strong>After the current tab</strong>: right after the tab in front.</li>
+</ul>
+<p>It covers every kind of tab: a shell, a server, a remote desktop or a tool. Pinned tabs stay
+first either way, so a tab opened while a pinned one is in front goes after the last pinned
+tab. The choice applies to the next tab you open.</p>
+<h2 id="show-games">Show games</h2>
+<p><strong>Show games</strong> is on to begin with. Switch it off and the Games group leaves the sidebar&#39;s
+Tools list, and the <strong>Games</strong> button leaves the icon row, both at once.</p>
+<p>The <strong>Show games</strong> box under the Tools list is the same switch. See <a href="games.html">Games</a>.</p>
+<h2 id="open-zavikterm-here-in-the-file-manager">&quot;Open ZavikTerm here&quot; in the file manager</h2>
+<p>The last switch puts ZavikTerm into your file manager&#39;s right-click menu. Its name says which
+file manager:</p>
+<ul>
+<li>on Windows, <strong>&quot;Open ZavikTerm here&quot; in the right-click menu of File Explorer</strong>;</li>
+<li>on Linux Mint, <strong>&quot;Open ZavikTerm here&quot; in the right-click menu of Files (Nemo)</strong>.</li>
+</ul>
+<p>On a system where ZavikTerm knows of no file manager to add it to, the switch is not shown.</p>
+<p>With the switch on:</p>
+<ol>
+<li>In the file manager, right-click a folder, or the empty space inside one.</li>
+<li>Click <strong>Open ZavikTerm here</strong>. On Windows 11 it is under <strong>Show more options</strong>.</li>
+</ol>
+<p>A new ZavikTerm window opens with a terminal in that folder, using the shell that <code>+</code> opens.
+It is a window of its own, even when ZavikTerm is already open. The entry is offered on
+folders only, not on files.</p>
+<p>Switching it off takes the entry out of the menu again. On Windows the entry is kept in your
+own part of the Windows registry, so no administrator rights are needed.</p>
+<p>This switch differs from the others in two ways:</p>
+<ul>
+<li><strong>It is read from the system each time.</strong> The tab shows how the menu really stands now. If
+the entry starts another copy of ZavikTerm, for example after ZavikTerm was moved, the line
+under the switch says so. Switch it off and on again to point it at this copy.</li>
+<li><strong>It is not part of a backup.</strong> After restoring a backup on another computer, switch it on
+there yourself.</li>
+</ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="terminals.html">Opening a terminal on this computer</a></li>
+<li><a href="home-tab.html">The Home tab</a></li>
+<li><a href="tabs.html">Tabs</a></li>
+<li><a href="settings-backup.html">Backup and restore</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="settings.html"><span>Previous</span>The Settings box</a><a class="site-step site-step-next" href="settings-terminal.html"><span>Next</span>Terminal settings</a></div>
+</main>
+</div>
+</body>
+</html>

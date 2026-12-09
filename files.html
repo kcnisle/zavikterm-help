@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Files list · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html" aria-current="page">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Files on a server</p>
+<article class="help-page">
+<h1 id="the-files-list">The Files list</h1>
+<p>While a server&#39;s tab is in front, the sidebar can show that server&#39;s files and folders. You
+can look around, open and edit text files, rename, delete, and
+<a href="file-transfers.html">copy files in both directions</a>.</p>
+<p>It uses the connection the tab already has. You are not asked to log in again.</p>
+<p><img src="pictures/files-window.png" alt="The window with the Files list of a server in a widened sidebar" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Files list beside the server's terminal. The sidebar has been dragged wider to show every column.</span></p>
+<h2 id="opening-it">Opening it</h2>
+<ol>
+<li>Open a server, so that its tab is in front.</li>
+<li>Click <strong>Files</strong> at the top of the sidebar.</li>
+</ol>
+<p>The card at the top names the server whose files you are looking at. It has an amber edge and
+the word <code>ROOT</code> when you are logged in as root. The list starts in your home folder on the
+server, and follows you when you click another server&#39;s tab.</p>
+<blockquote>
+<p>To have the list appear by itself each time you log in to a server, switch that on in
+<strong>Settings</strong> on the <a href="settings-ssh.html"><strong>SSH</strong> tab</a>.</p>
+</blockquote>
+<h2 id="moving-around">Moving around</h2>
+<p><img src="pictures/files-list.png" alt="The Files list: the server's name, the folder box, the buttons and the list itself" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The parts of the Files list.</span></p>
+<ul>
+<li><strong>Double-click a folder</strong> to open it.</li>
+<li><strong>The arrow</strong> to the left of the folder box goes up one folder.</li>
+<li><strong>The folder box</strong> shows where you are. Type a folder there and press <code>Enter</code> to go
+straight to it.</li>
+<li><strong>The round arrow</strong> on the right reads the folder again.</li>
+<li><strong>Click a column heading</strong> to sort by it. Click again to reverse the order. Folders always
+come first.</li>
+</ul>
+<p><strong>Size</strong>, <strong>Modified</strong> and <strong>Permissions</strong> appear as the sidebar gets wider. Drag the
+sidebar&#39;s edge to make room.</p>
+<h2 id="working-with-a-file-or-folder">Working with a file or folder</h2>
+<p>Right-click it:</p>
+<p><img src="pictures/files-menu.png" alt="The menu that appears when a file in the list is right-clicked" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">A file's right-click menu.</span></p>
+<ul>
+<li><strong>Edit</strong> (a file) opens it in the editor described below. <strong>Open</strong> (a folder) goes into it.</li>
+<li><strong>Download…</strong> copies it to this computer.</li>
+<li><strong>Rename</strong> gives it a new name.</li>
+<li><strong>Delete</strong> removes it from the server, after asking. Deleting a folder deletes everything
+in it, and the question tells you how many items are directly inside.</li>
+</ul>
+<p><strong>New folder</strong>, above the list, makes a folder in the one you are looking at.</p>
+<p>With the list selected, the keyboard works too: the arrow keys move, <code>Enter</code> opens or edits,
+<code>Backspace</code> goes up one folder, <code>F2</code> renames and <code>Delete</code> deletes.</p>
+<h2 id="editing-a-text-file">Editing a text file</h2>
+<p>Double-click a text file, or right-click it and click <strong>Edit</strong>. It opens in an editor over
+the window.</p>
+<ul>
+<li><code>Ctrl+S</code> saves the file back to the server.</li>
+<li>If someone changed the file on the server while you had it open, saving stops and asks
+whether to <strong>Overwrite anyway</strong> or <strong>Keep editing</strong>.</li>
+<li>Closing with changes you have not saved asks first.</li>
+</ul>
+<p>The editor is for small text files: up to 1 MB. A file that is larger, or is not text, is
+not opened, and a message says why. Download such a file instead.</p>
+<h2 id="following-the-terminal">Following the terminal</h2>
+<p>Tick <strong>Follow terminal folder</strong> and the list goes wherever you <code>cd</code> to in the terminal.</p>
+<p>For this, the server&#39;s shell must tell ZavikTerm which folder it is in. Until it has done so,
+a <strong>How to turn it on</strong> link appears beside the tick box, with the one line to add to a file
+on the server. ZavikTerm never types into your shell to find out by itself.</p>
+<h2 id="when-the-list-is-empty">When the list is empty</h2>
+<ul>
+<li><strong>The tab in front is not a server.</strong> The Files list belongs to SSH tabs.</li>
+<li><strong>The server&#39;s connection has ended.</strong> Click <strong>Reconnect</strong> in its tab first.</li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="macros.html"><span>Previous</span>Macros</a><a class="site-step site-step-next" href="file-transfers.html"><span>Next</span>Copying files to and from a server</a></div>
+</main>
+</div>
+</body>
+</html>

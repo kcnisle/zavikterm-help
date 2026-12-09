@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Open network ports · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html" aria-current="page">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="open-network-ports">Open network ports</h1>
+<p><strong>Open network ports</strong> shows every network port in use on this computer and the program that
+holds it. Use it to see what is waiting for connections, or to find out which program has
+taken a port that another one wants. It is in the <strong>System</strong> group of the
+<a href="tools.html">Tools list</a>. That page also explains what every tool shares: its tab, the <strong>?</strong>,
+the window of its own and how the lists sort.</p>
+<p><img src="pictures/tool-ports.png" alt="The list of ports narrowed by a word in the filter box and the Listening only tick box" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The list narrowed with the filter box and Listening only.</span></p>
+<h2 id="reading-the-list">Reading the list</h2>
+<p>Each line is one port, or one connection through a port. Both kinds of port are listed, TCP
+and UDP, on both kinds of address, IPv4 and IPv6.</p>
+<ul>
+<li><strong>Protocol</strong>: <code>TCP</code> or <code>UDP</code>.</li>
+<li><strong>Local address</strong>: the address and port on this computer, written <code>address:port</code>. An IPv6
+address stands in square brackets.</li>
+<li><strong>Remote address</strong>: the other end of a TCP connection. A dash stands there for a port that
+is only waiting, and for every UDP port.</li>
+<li><strong>State</strong>: for TCP, such as <code>LISTEN</code> (waiting for a connection) or <code>ESTABLISHED</code>
+(connected). UDP has no state, so it shows a dash.</li>
+<li><strong>PID</strong>: the number of the process that holds the port.</li>
+<li><strong>Program</strong>: that process&#39;s name.</li>
+</ul>
+<p>The list starts in the order of the local port numbers. The right end of the bar counts what
+you see, such as <code>8 of 143 ports</code>.</p>
+<p>The local address tells you who can reach a waiting port:</p>
+<ul>
+<li><code>127.0.0.1</code> or <code>[::1]</code> is this computer only.</li>
+<li><code>0.0.0.0</code> or <code>[::]</code> is every network adapter, so other machines can try it.</li>
+<li>Any other address is the one adapter that has that address.</li>
+</ul>
+<h2 id="narrowing-the-list">Narrowing the list</h2>
+<ul>
+<li>Type in the box that says <strong>Filter by port, address or program</strong>. Part of a port number, an
+address, a state, a program&#39;s name or a PID is enough.</li>
+<li>Tick <strong>Listening only</strong> to keep the ports that wait for others to connect: TCP ports in the
+<code>LISTEN</code> state, and every UDP port. Connections already made are hidden.</li>
+</ul>
+<p>The two work together.</p>
+<h2 id="refreshing">Refreshing</h2>
+<p>The list is read once, when the tool opens. It does not update by itself. Click <strong>Refresh</strong>
+to read it again, for example after starting or stopping a program.</p>
+<h2 id="when-something-is-missing">When something is missing</h2>
+<ul>
+<li><strong>A dash under PID or Program.</strong> The system does not let you see which program holds that
+port. On Linux this is so for other users&#39; programs, unless ZavikTerm itself runs as root.</li>
+<li><strong>A red line above the list.</strong> The ports could not be read, and the line says why. Click
+<strong>Refresh</strong> to try again.</li>
+</ul>
+<h2 id="stopping-the-program-behind-a-port">Stopping the program behind a port</h2>
+<p>This tool only shows. To stop a program, note its <strong>PID</strong>, open
+<a href="tool-processes.html">Running processes</a>, type the PID in the filter box there, and end it.</p>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="tool-processes.html">Running processes</a></li>
+<li><a href="tools.html">The Tools list</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-processes.html"><span>Previous</span>Running processes</a><a class="site-step site-step-next" href="tool-hardware.html"><span>Next</span>Hardware</a></div>
+</main>
+</div>
+</body>
+</html>

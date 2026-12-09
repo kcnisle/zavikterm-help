@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Terminal settings · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html" aria-current="page">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Settings</p>
+<article class="help-page">
+<h1 id="terminal-settings">Terminal settings</h1>
+<p>The <strong>Terminal</strong> tab of the <a href="settings.html">Settings box</a> sets how terminals look and behave.
+There is one set of choices for every terminal, on this computer and on a server alike. Each
+change reaches the terminals already open at once.</p>
+<h2 id="text-size">Text size</h2>
+<p><strong>Text size</strong> runs from 8 to 32 and starts at 14. Click <code>−</code> or <code>+</code> to step it, or <strong>Reset</strong> to
+go back to 14.</p>
+<p><code>Ctrl+Shift+=</code>, <code>Ctrl+Shift+-</code> and <code>Ctrl+Shift+0</code> do the same from inside a terminal. See
+<a href="terminals.html#making-the-text-larger-or-smaller">Making the text larger or smaller</a>.</p>
+<h2 id="colour-scheme">Colour scheme</h2>
+<p><strong>Colour scheme</strong> chooses the colours of every terminal: the background, the plain text, and
+the colours programs print in. There are twenty-four schemes, all dark, in three groups.</p>
+<p><img src="pictures/settings-terminal.png" alt="The Terminal tab with the colour scheme list and the sample under it" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Terminal tab. The sample under the Colour scheme list shows the chosen scheme.</span></p>
+<ul>
+<li><strong>ZavikTerm&#39;s own</strong>: <strong>ZavikTerm</strong>, the scheme it starts with; <strong>Zavik Neon</strong>, pink, purple
+and blue on deep navy; <strong>Zavik Ember</strong>, warm amber and orange on charcoal; and <strong>Zavik
+Aurora</strong>, greens and teals on near-black.</li>
+<li><strong>Well-known</strong>: <strong>Ayu Dark</strong>, <strong>Catppuccin Mocha</strong>, <strong>Cobalt2</strong>, <strong>Dracula</strong>, <strong>Everforest
+Dark</strong>, <strong>Gruvbox Dark</strong>, <strong>Kanagawa</strong>, <strong>Monokai</strong>, <strong>Night Owl</strong>, <strong>Nord</strong>, <strong>One Dark</strong>,
+<strong>Rosé Pine</strong>, <strong>Solarized Dark</strong>, <strong>Synthwave &#39;84</strong>, <strong>Tokyo Night</strong>, <strong>Tomorrow Night</strong> and
+<strong>Zenburn</strong>.</li>
+<li><strong>Retro</strong>: <strong>Classic</strong>, the colours of the old xterm terminal on black; and <strong>Green
+Phosphor</strong> and <strong>Amber Phosphor</strong>, which look like an old one-colour screen, with every
+colour a shade of green or of amber.</li>
+</ul>
+<h3 id="the-sample">The sample</h3>
+<p>Under the list is a small pretend terminal in the chosen scheme. It shows a prompt, a list of
+files with coloured names, an &quot;ok&quot; in green, a &quot;warning&quot; in yellow and an &quot;error&quot; in red.
+Below that is a thin strip of the scheme&#39;s sixteen colours, the normal ones above the bright
+ones. Nothing in the sample runs.</p>
+<p>The colours programs print in only show where a program uses colour. Some well-known schemes
+have a colour or two that is dim on their background, so look at the sample before you settle
+on one.</p>
+<h3 id="what-changes-and-what-does-not">What changes, and what does not</h3>
+<p>A choice repaints every open terminal at once. Only terminals change. The window round them,
+with its tabs, sidebar and icon row, keeps its own colours.</p>
+<h2 id="cursor-shape-and-blinking-cursor">Cursor shape and Blinking cursor</h2>
+<p><strong>Cursor shape</strong> is <strong>Bar (thin line)</strong>, <strong>Block</strong> or <strong>Underline</strong>. It starts as the bar.</p>
+<p><strong>Blinking cursor</strong> is on to begin with. Off keeps the cursor steady.</p>
+<h2 id="lines-kept-to-scroll-back">Lines kept to scroll back</h2>
+<p><strong>Lines kept to scroll back</strong> is how far up each terminal can scroll, and how far back
+<a href="copy-paste.html#finding-text">find</a> can search. The choices are 1,000, 2,000, 5,000, 10,000,
+20,000, 50,000 and 100,000 lines. It starts at 10,000.</p>
+<p>More lines use more memory in every tab. Choosing a lower number drops the oldest lines of
+open terminals at once.</p>
+<h2 id="paste-with-a-right-click">Paste with a right-click</h2>
+<p><strong>Paste with a right-click</strong> is off to begin with. Switched on, a right-click in a terminal
+pastes the clipboard instead of showing a menu. <code>Ctrl+Shift+V</code> pastes either way.</p>
+<ul>
+<li>Several lines are still shown first, as with every paste.</li>
+<li>A program that has taken over the mouse, such as an editor or a file manager running in the
+terminal, keeps its own right-click.</li>
+<li>Remote desktop tabs are not affected.</li>
+</ul>
+<p>See <a href="copy-paste.html#pasting-with-a-right-click">Pasting with a right-click</a>.</p>
+<h2 id="ask-before-pasting-several-lines">Ask before pasting several lines</h2>
+<p><strong>Ask before pasting several lines</strong> is on to begin with. When the clipboard holds more than
+one line, ZavikTerm shows the lines and waits for your answer. Switched off, they go straight
+in, in a terminal and in a VNC remote desktop tab alike.</p>
+<blockquote>
+<p><strong>Think twice before switching this off.</strong> A shell runs each line the moment it arrives, so
+the wrong thing on the clipboard would run before you had seen it.</p>
+</blockquote>
+<p>See <a href="copy-paste.html#pasting-several-lines">Pasting several lines</a>.</p>
+<h2 id="ask-before-closing-a-session-that-is-still-running">Ask before closing a session that is still running</h2>
+<p><strong>Ask before closing a session that is still running</strong> is off to begin with: a single session
+closes at once. Switched on, ZavikTerm asks &quot;Close this session?&quot; before it closes one that is
+still running, whether you use the <code>×</code> on a tab, <strong>Close pane</strong> or <code>Ctrl+Shift+W</code>.</p>
+<p>Two things do not depend on the switch:</p>
+<ul>
+<li>A session that has ended, or lost its connection, never asks.</li>
+<li>Closing several sessions at a time, or anything that would cancel a file transfer, always
+asks.</li>
+</ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="terminals.html">Opening a terminal on this computer</a></li>
+<li><a href="copy-paste.html">Copy, paste and find</a></li>
+<li><a href="settings-display.html">Display settings</a>, for the size of everything in the window</li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="settings-general.html"><span>Previous</span>General settings</a><a class="site-step site-step-next" href="settings-ssh.html"><span>Next</span>SSH settings</a></div>
+</main>
+</div>
+</body>
+</html>

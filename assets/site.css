@@ -1,0 +1,596 @@
+:root {
+  --color-frame: #090e17;
+  --color-frame-edge: #05080d;
+  --color-panel: #1e293b;
+  --color-border: #334155;
+  --color-canvas: #04060a;
+  --color-statusbar: #0b111a;
+  --color-accent: #00e5ff;
+  --color-accent-hi: #67e8f9;
+  --color-accent-hi-2: #a5f3fc;
+  --color-ok: #10b981;
+  --color-warn: #f59e0b;
+  --color-danger: #ef4444;
+  --color-danger-hi: #fca5a5;
+  --color-fg: #e2e8f0;
+  --color-fg-muted: #94a3b8;
+  --color-selection: #67e8f94d;
+  --color-ansi-black: #0b111a;
+  --color-ansi-red: #ef4444;
+  --color-ansi-green: #10b981;
+  --color-ansi-yellow: #f59e0b;
+  --color-ansi-blue: #3b82f6;
+  --color-ansi-magenta: #a855f7;
+  --color-ansi-cyan: #00e5ff;
+  --color-ansi-white: #cbd5e1;
+  --color-ansi-bright-black: #475569;
+  --color-ansi-bright-red: #f87171;
+  --color-ansi-bright-green: #34d399;
+  --color-ansi-bright-yellow: #fbbf24;
+  --color-ansi-bright-blue: #60a5fa;
+  --color-ansi-bright-magenta: #c084fc;
+  --color-ansi-bright-cyan: #67e8f9;
+  --color-ansi-bright-white: #f8fafc;
+  --color-tag-pink: #ec4899;
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+}
+
+/*
+ * Bundled fonts (SPEC §5). Both are licensed under the SIL Open Font License 1.1;
+ * see LICENSE-JetBrainsMono.txt and LICENSE-Inter.txt in ./fonts/.
+ * No remote fonts are ever loaded (SPEC §4.4).
+ */
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("fonts/JetBrainsMono-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("fonts/JetBrainsMono-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url("fonts/JetBrainsMono-Italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: italic;
+  font-weight: 700;
+  font-display: block;
+  src: url("fonts/JetBrainsMono-BoldItalic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: block;
+  src: url("fonts/InterVariable.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: block;
+  src: url("fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
+/*
+ * The help website's own frame (SPEC §6.13, v1.12.0): the top line, the list of pages with its
+ * search box, and the page beside it. The colours and fonts are ZavikTerm's own tokens (SPEC
+ * §5), which `build.ts` copies in above this file from `src/theme/tokens.css`; a help page's
+ * text is styled by the Help tab's own `src/help/help.css`, which follows this file. No colour
+ * is written out here.
+ */
+* {
+  box-sizing: border-box;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+html {
+  color-scheme: dark;
+  background: var(--color-canvas);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-canvas);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-size: 15px;
+}
+
+:is(a, button, input, summary, img[tabindex]):focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.site-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-frame);
+}
+
+/* The line under the top row in the Z's colours, as over the app's active tab. */
+.site-top {
+  border-image: linear-gradient(90deg, var(--color-tag-pink), var(--color-ansi-magenta) 55%, var(--color-ansi-blue)) 1;
+}
+
+.site-name {
+  color: var(--color-fg);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-name span {
+  color: var(--color-accent);
+  font-weight: 500;
+}
+
+.site-version-link {
+  color: var(--color-fg-muted);
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+
+.site-version-link:hover {
+  color: var(--color-accent-hi);
+}
+
+.site-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.site-nav {
+  width: 17rem;
+  flex-shrink: 0;
+  align-self: flex-start;
+  position: sticky;
+  top: 0;
+  max-height: 100vh;
+  overflow-y: auto;
+  padding-bottom: 1rem;
+  border-right: 1px solid var(--color-border);
+  background: var(--color-frame);
+  min-height: calc(100vh - 3rem);
+}
+
+.site-search {
+  padding: 0.6rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.site-search input {
+  width: 100%;
+  padding: 0.4rem 0.55rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.25rem;
+  background: var(--color-canvas);
+  color: var(--color-fg);
+  font: inherit;
+  font-size: 0.85rem;
+}
+
+.site-search input::placeholder {
+  color: var(--color-fg-muted);
+}
+
+.site-search input:focus {
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.site-search p {
+  margin: 0.35rem 0.2rem 0;
+  color: var(--color-fg-muted);
+  font-size: 0.75rem;
+}
+
+.site-nav summary {
+  display: none;
+}
+
+.site-nav section {
+  margin-top: 0.5rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.site-nav section:first-of-type {
+  margin-top: 0.4rem;
+  border-top: 0;
+}
+
+.site-nav h2 {
+  margin: 0;
+  padding: 0 0.75rem 0.25rem;
+  color: var(--color-accent-hi);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.site-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav li a {
+  display: block;
+  padding: 0.28rem 0.75rem;
+  border-left: 2px solid transparent;
+  color: var(--color-fg-muted);
+  font-size: 0.83rem;
+  text-decoration: none;
+}
+
+.site-nav li a:hover {
+  background: var(--color-panel);
+  color: var(--color-fg);
+}
+
+.site-nav li a[aria-current="page"] {
+  border-left-color: var(--color-accent);
+  background: var(--color-panel);
+  color: var(--color-fg);
+}
+
+.site-hit-title {
+  display: block;
+  color: var(--color-fg);
+  font-weight: 600;
+}
+
+.site-hit-line {
+  display: block;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.site-hit-line mark {
+  padding: 0 0.1rem;
+  border-radius: 0.15rem;
+  background: color-mix(in srgb, var(--color-accent) 25%, transparent);
+  color: var(--color-fg);
+}
+
+.site-hit-none {
+  padding: 0.5rem 0.75rem;
+  color: var(--color-fg-muted);
+  font-size: 0.8rem;
+}
+
+.site-main {
+  flex: 1;
+  min-width: 0;
+  max-width: 54rem;
+  margin: 0 auto;
+  padding: 1.5rem 2rem 3rem;
+}
+
+.site-group {
+  margin: 0 0 0.25rem;
+  color: var(--color-fg-muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+/* The page's text a little larger than in the app's tab: a browser is read from further off. */
+.site-main .help-page {
+  font-size: 0.95rem;
+}
+
+.site-steps {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.site-step {
+  max-width: 48%;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.25rem;
+  color: var(--color-fg);
+  font-size: 0.83rem;
+  text-decoration: none;
+}
+
+.site-step:hover {
+  border-color: var(--color-accent);
+  background: var(--color-panel);
+}
+
+.site-step span {
+  display: block;
+  color: var(--color-fg-muted);
+  font-size: 0.65rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.site-step-next {
+  margin-left: auto;
+  text-align: right;
+}
+
+.site-verdict {
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0 0.375rem 0.375rem 0;
+  background: var(--color-frame);
+  font-weight: 600;
+}
+
+.site-verdict[data-kind="older"] {
+  border-left-color: var(--color-warn);
+}
+
+.site-verdict[data-kind="same"],
+.site-verdict[data-kind="ahead"] {
+  border-left-color: var(--color-ok);
+}
+
+.site-enlarged {
+  max-width: 96vw;
+  max-height: 96vh;
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.375rem;
+  background: var(--color-frame);
+  color: var(--color-fg);
+  text-align: right;
+  cursor: zoom-out;
+}
+
+.site-enlarged::backdrop {
+  background: color-mix(in srgb, var(--color-canvas) 85%, transparent);
+}
+
+.site-enlarged img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(96vh - 4rem);
+  margin-bottom: 0.4rem;
+}
+
+.site-enlarged button {
+  padding: 0.25rem 0.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.25rem;
+  background: var(--color-panel);
+  color: var(--color-fg);
+  font: inherit;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+/* A narrow screen: the list of pages above the page, folded under "Pages". */
+@media (max-width: 800px) {
+  .site-body {
+    display: block;
+  }
+
+  .site-nav {
+    position: static;
+    width: auto;
+    max-height: none;
+    min-height: 0;
+    padding-bottom: 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .site-nav summary {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    color: var(--color-fg-muted);
+    font-size: 0.83rem;
+    cursor: pointer;
+  }
+
+  .site-nav details[open] {
+    padding-bottom: 0.75rem;
+  }
+
+  .site-main {
+    padding: 1rem 1rem 2rem;
+  }
+}
+
+/*
+ * How a help page reads (SPEC §6.13, v1.11.0). The page's HTML comes from its Markdown file, so
+ * it carries no classes of its own; everything is styled from here, under `.help-page`, with
+ * the theme's colours (SPEC §5): no colour is written out in this file.
+ */
+.help-page {
+  color: var(--color-fg);
+  font-size: 0.875rem;
+  line-height: 1.65;
+  user-select: text;
+}
+
+.help-page h1 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.help-page h2 {
+  margin: 1.75rem 0 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--color-accent-hi);
+}
+
+.help-page h3 {
+  margin: 1.25rem 0 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.help-page p {
+  margin: 0.6rem 0;
+}
+
+.help-page ul,
+.help-page ol {
+  margin: 0.6rem 0;
+  padding-left: 1.5rem;
+}
+
+.help-page ul {
+  list-style: disc;
+}
+
+.help-page ol {
+  list-style: decimal;
+}
+
+.help-page li {
+  margin: 0.25rem 0;
+}
+
+.help-page li::marker {
+  color: var(--color-fg-muted);
+}
+
+.help-page strong {
+  font-weight: 600;
+  color: var(--color-ansi-bright-white);
+}
+
+.help-page a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.help-page a:hover {
+  color: var(--color-accent-hi);
+}
+
+/* Keys and things to type, such as Ctrl+Shift+T. */
+.help-page code {
+  padding: 0.05rem 0.35rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.25rem;
+  background: var(--color-panel);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.help-page pre {
+  margin: 0.75rem 0;
+  padding: 0.6rem 0.8rem;
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 0.375rem;
+  background: var(--color-frame);
+}
+
+.help-page pre code {
+  padding: 0;
+  border: 0;
+  background: none;
+  white-space: pre;
+}
+
+/* A note set apart from the steps: written as a quotation in the page. */
+.help-page blockquote {
+  margin: 0.9rem 0;
+  padding: 0.5rem 0.9rem;
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0 0.375rem 0.375rem 0;
+  background: var(--color-frame);
+  color: var(--color-fg);
+}
+
+.help-page blockquote p {
+  margin: 0.25rem 0;
+}
+
+.help-page table {
+  margin: 0.9rem 0;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.help-page th,
+.help-page td {
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.help-page th {
+  background: var(--color-panel);
+  font-weight: 600;
+}
+
+.help-page hr {
+  margin: 1.5rem 0;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+}
+
+/* A picture: as wide as the text at most, with an edge, and a hint that a click enlarges it. */
+.help-page img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.9rem 0 0.35rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.375rem;
+  cursor: zoom-in;
+}
+
+.help-page img:hover {
+  border-color: var(--color-accent);
+}
+
+.help-page .help-caption {
+  display: block;
+  margin-bottom: 0.9rem;
+  color: var(--color-fg-muted);
+  font-size: 0.78rem;
+}

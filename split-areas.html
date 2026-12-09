@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Split areas and Broadcast · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html" aria-current="page">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Working in terminals</p>
+<article class="help-page">
+<h1 id="split-areas-and-broadcast">Split areas and Broadcast</h1>
+<p>One tab can show several sessions side by side or one above the other. Each part is called an
+<strong>area</strong>.</p>
+<p><img src="pictures/split-areas.png" alt="One tab divided into three areas, each showing the same server" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">A tab split into three areas. The one being worked in has a thin blue outline.</span></p>
+<h2 id="splitting">Splitting</h2>
+<p>Click in the terminal you want to divide, then:</p>
+<ul>
+<li><strong>Split right</strong> (<code>Ctrl+Shift+D</code>) puts a new area beside it.</li>
+<li><strong>Split down</strong> (<code>Ctrl+Shift+E</code>) puts a new area under it.</li>
+</ul>
+<p>The new area holds another of the same thing:</p>
+<ul>
+<li>from a local terminal, another of the same shell;</li>
+<li>from a server, a second command line on the <strong>same connection</strong>. You are not asked to log in
+again.</li>
+</ul>
+<p>Split as many times as you like. Drag the line between two areas to change their sizes.</p>
+<h2 id="working-in-one-area">Working in one area</h2>
+<ul>
+<li>Click an area to work in it. It gets a thin blue outline, and the status bar and the
+<a href="files.html">Files list</a> follow it.</li>
+<li><code>Alt</code> with an arrow key moves to the neighbouring area in that direction. ZavikTerm takes
+these keys only while the tab is split; otherwise they go to the shell.</li>
+</ul>
+<h2 id="several-sessions-in-one-area">Several sessions in one area</h2>
+<p>Each area of a split tab has a small tab row of its own.</p>
+<ul>
+<li>The small <code>+</code> at the end of that row (<code>Ctrl+Shift+N</code>) opens another session of the same kind
+inside the area. Only one shows at a time; the others keep running behind it.</li>
+<li>Click a small tab to bring that session forward. <code>Ctrl+Shift+PageDown</code> and
+<code>Ctrl+Shift+PageUp</code> step through them.</li>
+<li>Drag a small tab along its row, or into another area of the same tab, to move it.</li>
+</ul>
+<p>While a tab is split, whatever you open from outside it joins the area you are working in: a
+saved session, a quick search result, Quick Connect, or a shell button. To open a saved session
+in a tab of its own instead, right-click it and click <strong>Open in new tab</strong>.</p>
+<h2 id="closing">Closing</h2>
+<ul>
+<li><strong>Close pane</strong> (<code>Ctrl+Shift+W</code>), or the <code>×</code> on a small tab, closes the one session you are
+working in. When an area&#39;s last session closes, the area goes and its neighbour takes the
+room.</li>
+<li>The <code>×</code> on the tab itself closes every session in it. It asks first when two or more are
+still running.</li>
+</ul>
+<p>A server&#39;s connection closes when its last session closes.</p>
+<h2 id="broadcast-typing-into-every-area-at-once">Broadcast: typing into every area at once</h2>
+<p>With Broadcast on, what you type in one area is typed into all of them. It is meant for giving
+the same command to several servers.</p>
+<p><img src="pictures/broadcast.png" alt="A split tab with Broadcast on: every area has an amber outline" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">Broadcast is on: the button is lit and every area that receives your typing has an amber outline.</span></p>
+<ol>
+<li>Split the tab so each server has an area.</li>
+<li>Click <strong>Broadcast</strong> (<code>Ctrl+Shift+B</code>). The button lights up amber, and so does the outline
+of every area that will receive your typing.</li>
+<li>Type. Pasting is broadcast too, and asks once before pasting several lines.</li>
+<li>Click <strong>Broadcast</strong> again to switch it off.</li>
+</ol>
+<blockquote>
+<p><strong>Look for the amber outlines before you press Enter.</strong> Every outlined area will run the
+command.</p>
+</blockquote>
+<p>Broadcast reaches the session showing in each area, not the ones hidden behind small tabs. It
+skips sessions that have ended. It switches itself off when you go to another tab.</p>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tabs.html"><span>Previous</span>Tabs</a><a class="site-step site-step-next" href="copy-paste.html"><span>Next</span>Copy, paste and find</a></div>
+</main>
+</div>
+</body>
+</html>

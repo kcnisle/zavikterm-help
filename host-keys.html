@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The host key check · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html" aria-current="page">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Sessions</p>
+<article class="help-page">
+<h1 id="the-host-key-check">The host key check</h1>
+<p>Every SSH server has a <strong>host key</strong>: a long number that only that server holds, which lets it
+prove it is the same server as last time. ZavikTerm checks it on every connection, before your
+password or key is sent. This cannot be switched off.</p>
+<p>A host key is shown as a <strong>fingerprint</strong>: a short line beginning <code>SHA256:</code>.</p>
+<h2 id="the-first-time-unknown-host">The first time: &quot;Unknown host&quot;</h2>
+<p>The first time you connect to a server, ZavikTerm has no key on file for it, so it asks you.</p>
+<p><img src="pictures/host-key-unknown.png" alt="The Unknown host box showing a server's fingerprint and three buttons" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The question asked the first time you connect to a server.</span></p>
+<p>What to do:</p>
+<ol>
+<li>If you can, compare the fingerprint with one you trust. Whoever runs the server can tell
+you its fingerprint, or you can read it on the server itself.</li>
+<li>Then choose:<ul>
+<li><strong>Accept &amp; save</strong>: trust this key and remember it. You will not be asked again for this
+server unless its key changes.</li>
+<li><strong>Accept once</strong>: trust it for this connection only. You will be asked again next time.</li>
+<li><strong>Cancel</strong>: do not connect.</li>
+</ul>
+</li>
+</ol>
+<p>On a home network, with a machine you have just set up yourself, <strong>Accept &amp; save</strong> is the
+usual answer.</p>
+<h2 id="later-silence">Later: silence</h2>
+<p>From then on, each time you connect ZavikTerm compares the server&#39;s key with the one it
+saved. If they match you see nothing at all, and the login goes ahead.</p>
+<h2 id="if-the-key-has-changed-host-key-mismatch">If the key has changed: &quot;Host key mismatch&quot;</h2>
+<p>If the key the server shows is not the one on file, ZavikTerm stops and warns you in red.</p>
+<p><img src="pictures/host-key-changed.png" alt="The Host key mismatch warning, showing the fingerprint on file and the one presented now" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The warning shown when a server's key is not the one remembered.</span></p>
+<p>There is no button to ignore this warning. It means one of two things:</p>
+<ul>
+<li><strong>The server really has a new key.</strong> This happens when it was reinstalled or replaced, or
+when a different machine now has that address. This is the common reason.</li>
+<li><strong>Something between you and the server is pretending to be it.</strong> This is rare, but it is
+exactly what the check exists to catch.</li>
+</ul>
+<p>What to do:</p>
+<ol>
+<li>If you did not expect a change, click <strong>Cancel</strong> and find out why before you connect.</li>
+<li>If you know the server was reinstalled or replaced, click <strong>Remove old entry</strong>. ZavikTerm
+forgets the old key and connects again, and you get the <strong>Unknown host</strong> question for the
+new key, to check and accept as the first time.</li>
+</ol>
+<blockquote>
+<p><strong>If there is no Remove old entry button.</strong> The old key is then in your own
+<code>known_hosts</code> file, the one the <code>ssh</code> command uses, which ZavikTerm reads but never
+changes. The box tells you so. Remove that server&#39;s line from the file yourself, then
+connect again.</p>
+</blockquote>
+<h2 id="where-the-keys-are-kept">Where the keys are kept</h2>
+<p>ZavikTerm keeps the keys you accept in a file of its own. It also reads, without ever changing
+it, the <code>known_hosts</code> file in the <code>.ssh</code> folder of your home folder, so servers you already
+trust from the <code>ssh</code> command are trusted here too.</p>
+<h2 id="remote-desktop">Remote desktop</h2>
+<p>A remote desktop (RDP) session has a certificate in place of a host key. ZavikTerm checks it
+by the same rule and asks the same two questions. See <a href="remote-desktops.html">Remote desktops</a>.</p>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="ssh-login.html"><span>Previous</span>Logging in to a server</a><a class="site-step site-step-next" href="remote-desktops.html"><span>Next</span>Remote desktops</a></div>
+</main>
+</div>
+</body>
+</html>

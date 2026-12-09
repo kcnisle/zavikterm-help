@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Copy, paste and find · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html" aria-current="page">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Working in terminals</p>
+<article class="help-page">
+<h1 id="copy-paste-and-find">Copy, paste and find</h1>
+<p>In a terminal the plain <code>Ctrl+C</code> and <code>Ctrl+V</code> belong to the shell: <code>Ctrl+C</code> stops a running
+command. So ZavikTerm&#39;s own keys always add <code>Shift</code>.</p>
+<h2 id="copy">Copy</h2>
+<ol>
+<li>Drag with the mouse over the text in the terminal to select it.</li>
+<li>Press <code>Ctrl+Shift+C</code>.</li>
+</ol>
+<h2 id="paste">Paste</h2>
+<ul>
+<li>Press <code>Ctrl+Shift+V</code>, or</li>
+<li>right-click in the terminal, if you have switched that on. See below.</li>
+</ul>
+<p>The text goes in where the cursor is, as if you had typed it.</p>
+<h3 id="pasting-several-lines">Pasting several lines</h3>
+<p>A shell runs each line as soon as it arrives. So when the clipboard holds more than one line,
+ZavikTerm shows you the lines first and waits. Read them, then click to paste or to cancel.
+Nothing is sent until you answer.</p>
+<p>This is worth keeping. It catches the wrong thing on the clipboard before a server runs it.
+If you would rather not be asked, switch off <strong>Ask before pasting several lines</strong> in
+<strong>Settings</strong> on the <a href="settings-terminal.html"><strong>Terminal</strong> tab</a>.</p>
+<h3 id="pasting-with-a-right-click">Pasting with a right-click</h3>
+<p>Many terminals paste on a right-click. To have ZavikTerm do the same, switch on <strong>Paste with a
+right-click</strong> in <strong>Settings</strong> on the <strong>Terminal</strong> tab.</p>
+<h2 id="opening-a-link">Opening a link</h2>
+<p>Web addresses that a program prints, beginning <code>http://</code> or <code>https://</code>, can be opened in your
+web browser: hold <code>Ctrl</code> and click the address. A plain click does nothing, so a link is never
+opened by accident.</p>
+<h2 id="finding-text">Finding text</h2>
+<p>To search what the terminal has printed, including what has scrolled off the top:</p>
+<ol>
+<li>Press <code>Ctrl+Shift+F</code>. A small box opens at the top right of the terminal.</li>
+<li>Type what you are looking for. Matches are marked as you type, and the box shows how many
+there are.</li>
+<li>Press <code>Enter</code> for the next match and <code>Shift+Enter</code> for the one before, or use the two
+arrows in the box.</li>
+<li>Click the <code>×</code> in the box, or press <code>Esc</code>, to close it.</li>
+</ol>
+<p><img src="pictures/find.png" alt="A terminal with the find box open at its top right" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The find box, at the top right of the terminal.</span></p>
+<p>How far back you can search depends on how many lines the terminal keeps. That number is set
+in <strong>Settings</strong> on the <strong>Terminal</strong> tab.</p>
+<h2 id="keeping-what-a-terminal-printed">Keeping what a terminal printed</h2>
+<p>Right-click the tab:</p>
+<ul>
+<li><strong>Save terminal output…</strong> saves what is there now as a text file.</li>
+<li><strong>Start logging…</strong> writes everything printed from now on to a file.</li>
+</ul>
+<p>Both are described in <a href="tabs.html#the-tab-menu">Tabs</a>.</p>
+<h2 id="if-a-key-does-nothing">If a key does nothing</h2>
+<p>All of these keys can be given another letter, or switched off, in <strong>Settings</strong> on the
+<strong>Shortcuts</strong> tab. The ones named on this page are the standard ones. See
+<a href="shortcuts.html">Keyboard shortcuts</a>.</p>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="split-areas.html"><span>Previous</span>Split areas and Broadcast</a><a class="site-step site-step-next" href="macros.html"><span>Next</span>Macros</a></div>
+</main>
+</div>
+</body>
+</html>

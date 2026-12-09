@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Home tab · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html" aria-current="page">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Start here</p>
+<article class="help-page">
+<h1 id="the-home-tab">The Home tab</h1>
+<p>The small house at the start of the tab row is the <strong>Home</strong> tab. It is always there. It
+cannot be closed, moved or renamed, and it is not counted as one of your tabs.</p>
+<p><img src="pictures/home-page.png" alt="The Home page with its three buttons, one pinned session and two recent sessions" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Home page.</span></p>
+<h2 id="what-is-on-the-home-page">What is on the Home page</h2>
+<ul>
+<li><strong>Start local terminal</strong> opens a terminal on this computer, as the <code>+</code> does.</li>
+<li><strong>New session</strong> opens the box for <a href="saved-sessions.html">saving a server</a>.</li>
+<li><strong>Find a saved session…</strong> opens the <a href="quick-connect.html">quick search</a>.</li>
+<li><strong>Pinned</strong> holds up to three saved sessions you want close at hand.</li>
+<li><strong>Recent sessions</strong> lists the last nine saved sessions you opened, newest first.</li>
+</ul>
+<p>Click a pinned or recent session to open it.</p>
+<h2 id="when-the-home-page-shows">When the Home page shows</h2>
+<ul>
+<li>When you click the house.</li>
+<li>When you close your last tab.</li>
+<li>When ZavikTerm starts, if you chose that. See below.</li>
+</ul>
+<p>The tabs you have open keep running behind it. Click any tab to go back to it.</p>
+<h2 id="pinning-a-session">Pinning a session</h2>
+<p>A pinned session is drawn as a purple card above the recent ones.</p>
+<ul>
+<li><strong>To pin:</strong> click the small pin on a session under <strong>Recent sessions</strong>. Or, in the sidebar,
+right-click a saved session and click <strong>Pin to Home</strong>. The second way reaches sessions you
+have not opened lately.</li>
+<li><strong>To unpin:</strong> click the pin on the card, or right-click the session in the sidebar and click
+<strong>Unpin from Home</strong>.</li>
+</ul>
+<p>Three sessions can be pinned. With three pinned, the pin buttons are greyed out until you
+unpin one.</p>
+<h2 id="starting-on-the-home-page">Starting on the Home page</h2>
+<p>ZavikTerm normally starts with a terminal already open. To start on the Home page instead,
+open <strong>Settings</strong>, go to the <a href="settings-general.html"><strong>General</strong> tab</a> and choose <strong>The Home tab</strong> beside <strong>At start-up,
+open</strong>.</p>
+<h2 id="what-the-lists-remember">What the lists remember</h2>
+<p>Only which sessions were opened or pinned. Sessions started with Quick Connect are not listed
+here; they have their own history in the <a href="quick-connect.html">quick search</a>.</p>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="terminals.html"><span>Previous</span>Opening a terminal on this computer</a><a class="site-step site-step-next" href="saved-sessions.html"><span>Next</span>Saved sessions</a></div>
+</main>
+</div>
+</body>
+</html>

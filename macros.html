@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Macros · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html" aria-current="page">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Working in terminals</p>
+<article class="help-page">
+<h1 id="macros">Macros</h1>
+<p>A <strong>macro</strong> is typing that ZavikTerm has recorded and can type again for you: a few commands
+you often give in the same order. Macros live in the sidebar. Click its <strong>Macros</strong> heading.</p>
+<p><img src="pictures/macro-recording.png" alt="The window while a macro is recorded: a red REC mark on the terminal and the Macros list in the sidebar" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">Recording. The red REC mark shows which terminal is being recorded.</span></p>
+<h2 id="recording">Recording</h2>
+<ol>
+<li>Click in the terminal you want to record. The top of the Macros list names it.</li>
+<li>Click <strong>● Record</strong>. A red <strong>REC</strong> mark appears at the top right of that terminal.</li>
+<li>Type your commands as usual.</li>
+<li>Click <strong>Stop</strong>.</li>
+</ol>
+<p>Only what you type is recorded, never what the terminal prints. The recording stays with the
+terminal it started in. If that terminal closes, recording stops by itself and what was typed
+so far is offered for saving.</p>
+<h2 id="saving">Saving</h2>
+<p>After <strong>Stop</strong> a panel opens at the top of the list. It shows how many lines were recorded,
+then <strong>the whole recording</strong>, then a <strong>Name</strong> box and the <strong>Delay between lines</strong> box. Type a
+name and click <strong>Save</strong>. <strong>Discard</strong> throws the recording away.</p>
+<h2 id="what-is-left-out-on-purpose">What is left out on purpose</h2>
+<p>ZavikTerm keeps a typed line only if the characters appeared on screen as you typed them. A
+shell shows a command while you type it. A password prompt shows nothing, or stars, so that
+line is dropped.</p>
+<p>These are never recorded:</p>
+<ul>
+<li><strong>Hidden typing</strong>, such as a password for <code>sudo</code> or for a login.</li>
+<li><strong>Pasted lines that include Enter.</strong> They arrive all at once, so nothing could appear on
+screen in between.</li>
+<li><strong>Any line with <code>Ctrl+V</code> in it.</strong> Many shells paste on that key. Played back, it would paste
+and run whatever is on the clipboard at that moment.</li>
+</ul>
+<p>When in doubt, a line is dropped, so now and then an ordinary line goes too. The panel says
+how many lines were left out. Type those yourself when you play the macro.</p>
+<blockquote>
+<p><strong>Read the recording before you save it.</strong> The rule catches typing that was hidden. It
+cannot know what is secret. A password typed by mistake where it shows on screen is recorded
+like any other line.</p>
+</blockquote>
+<h2 id="playing">Playing</h2>
+<p><img src="pictures/macros-list.png" alt="The Macros list in the sidebar with one saved macro and its Play, Edit and Delete buttons" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">A saved macro: its name, the start of what it types, and how many lines it has.</span></p>
+<ol>
+<li>Click in the terminal that should receive the typing.</li>
+<li>Click <strong>▶ Play</strong> on the macro&#39;s row.</li>
+</ol>
+<p>The macro is typed into that terminal one line at a time, with the macro&#39;s delay between
+lines. It goes to that one terminal only, even while <a href="split-areas.html">Broadcast</a> is on.</p>
+<p>While it plays, the button reads <strong>Stop</strong>. Click it to send no more lines. The lines already
+sent have run. If the terminal closes or loses its connection, the macro stops and a line in
+the list says so.</p>
+<p><strong>Play</strong> is greyed out while you are recording, while another macro is playing, and when the
+session you are working in has ended.</p>
+<h2 id="the-delay-between-lines">The delay between lines</h2>
+<p>The delay is the pause after each line, in milliseconds. It starts at 500, half a second, and
+can be anything from 0 to 10000, ten seconds.</p>
+<p>A macro does not wait for a command to finish. It only waits the delay. Give a longer delay
+when the commands need time, or the next line may be typed before the last one has ended.</p>
+<h2 id="changing-and-deleting">Changing and deleting</h2>
+<ul>
+<li><strong>Edit</strong> changes the name and the delay.</li>
+<li><strong>Delete</strong> removes the macro, after asking. It cannot be undone.</li>
+</ul>
+<p>The recorded text itself cannot be edited. To change what a macro types, record it again.</p>
+<h2 id="macros-in-a-backup">Macros in a backup</h2>
+<p>Macros are kept on this computer and are part of a <a href="settings-backup.html">backup</a>, exactly as
+they were recorded. The backup file is not encrypted, which is one more reason to keep secrets
+out of a macro.</p>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="split-areas.html">Split areas and Broadcast</a></li>
+<li><a href="copy-paste.html">Copy, paste and find</a></li>
+<li><a href="settings-backup.html">Backup and restore</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="copy-paste.html"><span>Previous</span>Copy, paste and find</a><a class="site-step site-step-next" href="files.html"><span>Next</span>The Files list</a></div>
+</main>
+</div>
+</body>
+</html>

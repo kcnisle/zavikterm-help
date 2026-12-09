@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Port scanner · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html" aria-current="page">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="port-scanner">Port scanner</h1>
+<p>The Port scanner shows which ports are open on one machine of your network. A port is a
+numbered door on a machine, and it is open when a program there is listening behind it: 22
+for SSH, 80 for a web page, and so on. Use it to see what a device offers, or whether a
+service you expect is really up. It is in the Tools list, in the <strong>Network</strong> group. What
+every tool has in common is on <a href="tools.html">The Tools list</a>.</p>
+<p><img src="pictures/tool-portscan.png" alt="The Port scanner after scanning one machine's common ports, with one open port listed" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">One machine's common ports scanned: one is open.</span></p>
+<h2 id="running-a-scan">Running a scan</h2>
+<ol>
+<li>In <strong>Machine (name or address)</strong>, type the machine, such as <code>192.168.1.20</code> or its name.</li>
+<li>Choose the ports:<ul>
+<li><strong>Common ports</strong>: the 40 best known, covering web pages, SSH, file sharing, mail,
+printers, databases and remote desktops.</li>
+<li><strong>1 to 1024</strong>: every port in that range.</li>
+<li><strong>These ports:</strong> your own list, typed in the box beside it. Separate numbers with commas
+or spaces and write ranges with a hyphen, such as <code>22, 80, 8000-8100</code>.</li>
+</ul>
+</li>
+<li>Click <strong>Scan</strong>, or press <code>Enter</code>.</li>
+</ol>
+<p>A bar shows how far the scan has got. <strong>Cancel</strong> stops it. What was found up to then is
+still shown, and the line at the top ends with &quot;(cancelled)&quot;.</p>
+<h2 id="reading-the-result">Reading the result</h2>
+<p>The line at the top sums it up, for example &quot;1 open of 40 scanned in 0.8 s&quot;. Under <strong>Open
+ports on</strong> and the machine&#39;s address is a list with three columns:</p>
+<ul>
+<li><strong>Port</strong>: the number.</li>
+<li><strong>Usual service</strong>: what normally lives at that number, such as <code>SSH</code> or <code>Remote Desktop</code>.
+This is looked up from the number. The scanner does not ask the program what it is, so a
+different program could be behind the port.</li>
+<li><strong>State</strong>: always <code>open</code>. Closed ports are not listed.</li>
+</ul>
+<p>If nothing answered you see &quot;No open ports found on 192.168.1.20 among the 40 scanned.&quot; That
+can mean that nothing is listening, that the machine&#39;s own firewall is hiding its ports, or
+that the machine is switched off.</p>
+<p>Two things to know:</p>
+<ul>
+<li>Each port gets a little under a second to answer.</li>
+<li>The scanner tries TCP connections only. A service that uses the other kind of traffic, UDP,
+does not show. TFTP is one of those.</li>
+</ul>
+<h2 id="private-networks-only">Private networks only</h2>
+<p>The scanner works on private networks and refuses everything else. Private addresses are the
+ones a home or office router gives out: those starting with <code>10.</code>, <code>192.168.</code>, or <code>172.16.</code>
+to <code>172.31.</code>. A name is looked up first and judged by the address it leads to.</p>
+<ul>
+<li>For anything outside, the scan does not start and a red line says that the machine is
+&quot;outside your private networks&quot;.</li>
+<li>If a name is not known on your network, the red line says it &quot;could not be found&quot;.</li>
+<li>If you choose <strong>These ports:</strong> and type nothing, you are asked to type the ports.</li>
+<li>A port that is not a number from 1 to 65535, or a range written backwards, is refused with
+a line saying which part was wrong.</li>
+</ul>
+<blockquote>
+<p><strong>Scan only networks that are yours.</strong> On a network someone else runs, such as at work or
+in a hotel, scanning may be against the rules. Ask first.</p>
+</blockquote>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="tool-netscan.html">Network scanner</a>, to find the machines first</li>
+<li><a href="tool-ports.html">Open network ports</a>, for the ports open on this computer</li>
+<li><a href="tool-servers.html">Servers</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-tunnels.html"><span>Previous</span>SSH tunnels</a><a class="site-step site-step-next" href="tool-netscan.html"><span>Next</span>Network scanner</a></div>
+</main>
+</div>
+</body>
+</html>

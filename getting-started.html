@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>A first look at ZavikTerm · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html" aria-current="page">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Start here</p>
+<article class="help-page">
+<h1 id="a-first-look-at-zavikterm">A first look at ZavikTerm</h1>
+<p>ZavikTerm is one window for the command lines you work in: the shells of this computer, and
+servers you reach over SSH, with their files beside them.</p>
+<p><img src="pictures/window.png" alt="The ZavikTerm window with a local shell and a server open in two tabs" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The window with two tabs open: a local PowerShell, and a server called Web server.</span></p>
+<h2 id="the-parts-of-the-window">The parts of the window</h2>
+<p>From top to bottom:</p>
+<ol>
+<li><strong>The icon row.</strong> The things used most, one click away. See below.</li>
+<li><strong>The tab row.</strong> One tab for each thing you have open. The house at its start is the
+<a href="home-tab.html">Home tab</a>, and the <code>+</code> after the last tab opens a new terminal.</li>
+<li><strong>The sidebar</strong>, on the left. Its four headings switch what it lists: <strong>Sessions</strong> (your
+<a href="saved-sessions.html">saved servers</a>), <strong>Files</strong> (the <a href="files.html">files of the server</a> in
+front), <strong>Macros</strong> (<a href="macros.html">typing you recorded</a>) and <strong>Tools</strong>
+(<a href="tools.html">the tools</a>). The <code>☰</code> button at the start of the tab row hides the
+sidebar and brings it back, and you can drag its edge to make it wider.</li>
+<li><strong>The working area.</strong> The terminal of the tab in front. It can be
+<a href="split-areas.html">split into several areas</a>.</li>
+<li><strong>The status bar</strong>, along the bottom. It describes the session you are working in: what
+kind it is (<code>LOCAL</code> or <code>SSH</code>), the computer or server, how long a signal takes to reach
+the server and come back, the size of the terminal in characters, and how long the session
+has been open. The version number at the right end opens <strong>About ZavikTerm</strong>.</li>
+</ol>
+<h2 id="the-icon-row">The icon row</h2>
+<p><img src="pictures/icon-row.png" alt="The row of picture buttons across the top of the window" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The icon row. Rest the mouse on a button to read what it does.</span></p>
+<p>The buttons stand in groups, parted by thin lines:</p>
+<ul>
+<li><strong>Session</strong> opens the box for <a href="saved-sessions.html">saving a new server</a>.</li>
+<li><strong>One button for each shell</strong> on this computer, such as <strong>PowerShell</strong> and <strong>CMD</strong>. Each
+<a href="terminals.html">opens a terminal</a> with that shell.</li>
+<li><strong>Split right</strong>, <strong>Split down</strong> and <strong>Broadcast</strong> work on the tab in front. They are
+explained in <a href="split-areas.html">Split areas and Broadcast</a>.</li>
+<li><strong>Sessions</strong>, <strong>Tools</strong> and <strong>Games</strong> show that list in the sidebar.</li>
+<li><strong>Servers</strong>, <strong>Tunnels</strong>, <strong>Packages</strong> and <strong>Editor</strong> each open one of
+<a href="tools.html">the tools</a>.</li>
+<li><strong>Search</strong> finds a saved session by name. <strong>Settings</strong> opens
+<a href="settings.html">the Settings box</a>. <strong>Help</strong> opens these pages. <strong>About</strong> shows the version.</li>
+<li><strong>Compact</strong>, at the right end, hides the row.</li>
+</ul>
+<p>You can choose which buttons the row shows, and their order, in <strong>Settings</strong> on the
+<a href="settings-toolbar.html"><strong>Toolbar</strong> tab</a>.</p>
+<h2 id="normal-view-and-compact-view">Normal view and Compact view</h2>
+<p>The window you see above is the <strong>Normal view</strong>. The <strong>Compact</strong> button swaps it for the
+<strong>Compact view</strong>, which has no icon row and so leaves more room for the terminal. The shell
+buttons and the split buttons move into the tab row as words.</p>
+<p><img src="pictures/compact-view.png" alt="The tab row in the Compact view, with the shell and split buttons as words" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The tab row in the Compact view.</span></p>
+<p>At the right end of that row are three small buttons: a gear for <strong>Settings</strong>, a question
+mark for <strong>Help</strong>, and two arrows pointing down that bring the Normal view back. ZavikTerm
+remembers which view you chose.</p>
+<h2 id="reading-this-help">Reading this help</h2>
+<ul>
+<li>Pick a page from the list on the left, or type a word into <strong>Search the help</strong> above it.</li>
+<li>Click any picture to see it larger. Click again, or press <code>Esc</code>, to put it away.</li>
+<li>A small round <strong>?</strong> at the right of every tool&#39;s heading, and at the right of the tabs of
+the Settings box, opens the page about that tool or that tab.</li>
+</ul>
+<h2 id="help-beside-your-work">Help beside your work</h2>
+<p>A help page is easiest to follow when you can see it while you do what it says. There are two
+ways to keep it in view. Help is in one place at a time, and the page you are reading goes
+with it.</p>
+<p><img src="pictures/help-beside.png" alt="The Wake on LAN tool with its help page in a panel at the right of the window" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">Help in a panel beside a tool: the page stays while you work on the left.</span></p>
+<p><strong>In a panel, in this window.</strong> This is the way for a single screen.</p>
+<ol>
+<li>On the Help tab, click the small panel button, just before <code>⧉</code>. Its tooltip reads <strong>Show
+beside your work</strong>. The same is in the tab&#39;s right-click menu.</li>
+<li>The Help tab closes and the page appears in a panel at the right of the window.</li>
+</ol>
+<p>The panel stays while you switch between your tabs. In it:</p>
+<ul>
+<li><strong>Pages</strong> shows the list of pages and the search box in place of the page. Pick a page, or
+click <strong>Pages</strong> again to go back to the one you were reading.</li>
+<li>Drag the panel&#39;s left edge to make it wider or narrower. ZavikTerm remembers the width.</li>
+<li>A <strong>?</strong> on a tool or in the Settings box shows its page in the panel.</li>
+<li><strong>Back to a tab</strong> makes Help a tab again, <code>⧉</code> moves it into a window of its own, and <code>×</code>
+closes it.</li>
+</ul>
+<p><strong>In a window of its own.</strong> The <code>⧉</code> button on the Help tab moves these pages into a separate
+window, which you can put on a second screen or beside the main window. <strong>Dock into main
+window</strong> puts them back as a tab.</p>
+<h2 id="this-help-on-the-web">This help on the web</h2>
+<p>Every page of this help is also on ZavikTerm&#39;s help website, with the same words and
+pictures. <strong>Open on the web</strong>, at the top right of a help page, opens the page you are reading
+in your web browser. That is handy for reading on a bigger screen or on another device, or for
+sending someone the address of a page.</p>
+<p>The pages inside ZavikTerm need no internet. Only this button opens the browser.</p>
+<h2 id="checking-for-a-newer-version">Checking for a newer version</h2>
+<ol>
+<li>Click <strong>About</strong> in the icon row. The version you have is under the name, and also at the
+bottom right of the window.</li>
+<li>Click <strong>Check for a newer version</strong>.</li>
+<li>Your web browser opens a page of the help website. Its first line says which version you
+have and whether a newer one is out.</li>
+</ol>
+<p>ZavikTerm does not update itself. For a newer version, ask the person who gave you ZavikTerm
+for the newer installer and run it over the one you have. Your saved sessions and settings
+stay as they are.</p>
+<blockquote>
+<p>ZavikTerm itself contacts nothing and sends nothing. The button only opens a page in your
+web browser, as a click on a link would.</p>
+</blockquote>
+<h2 id="where-to-go-next">Where to go next</h2>
+<ul>
+<li><a href="terminals.html">Open a terminal on this computer</a></li>
+<li><a href="saved-sessions.html">Save a server and connect to it</a></li>
+<li><a href="ssh-login.html">What happens when you log in</a></li>
+<li><a href="tools.html">The tools, one page each</a></li>
+<li><a href="settings.html">Every setting explained</a></li>
+<li><a href="shortcuts.html">All keyboard shortcuts</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-next" href="terminals.html"><span>Next</span>Opening a terminal on this computer</a></div>
+</main>
+</div>
+</body>
+</html>

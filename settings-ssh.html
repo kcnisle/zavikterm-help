@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SSH settings · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html" aria-current="page">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Settings</p>
+<article class="help-page">
+<h1 id="ssh-settings">SSH settings</h1>
+<p>The <strong>SSH</strong> tab of the <a href="settings.html">Settings box</a> holds the choices about servers you reach
+over SSH. Each one starts the way ZavikTerm has always behaved, and none of them is a
+password.</p>
+<p><img src="pictures/settings-ssh.png" alt="The SSH tab of the Settings box with its five settings" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The SSH tab.</span></p>
+<h2 id="send-keep-alives">Send keep-alives</h2>
+<p>A keep-alive is a small message ZavikTerm sends the server at a steady pace. It does two jobs:</p>
+<ul>
+<li>a quiet connection is not dropped somewhere on the way for being idle;</li>
+<li>a dead connection is noticed. After three keep-alives go unanswered, the session shows as
+disconnected.</li>
+</ul>
+<p><strong>Send keep-alives</strong> is on to begin with. Switched off, none are sent, and a dead connection
+is only noticed when you next type or send something.</p>
+<h2 id="keep-alive-every">Keep-alive every</h2>
+<p><strong>Keep-alive every</strong> sets the pace: <strong>10 seconds</strong>, <strong>15 seconds</strong>, <strong>30 seconds</strong>,
+<strong>1 minute</strong>, <strong>2 minutes</strong> or <strong>5 minutes</strong>. It starts at 30 seconds. A shorter time notices
+a lost connection sooner. The list is greyed out while <strong>Send keep-alives</strong> is off.</p>
+<blockquote>
+<p><strong>Both keep-alive settings apply to connections opened from now on.</strong> A server you are
+already connected to keeps the pace it started with.</p>
+</blockquote>
+<p>The same pace is used for the server in between when a session connects through another
+server, and for a tunnel&#39;s connection.</p>
+<h2 id="default-login-name">Default login name</h2>
+<p><strong>Default login name</strong> is a user name ZavikTerm can fall back on. It is empty to begin with,
+and the box then shows &quot;None&quot;.</p>
+<p>Type one word and press <code>Enter</code>. A name with a space in it is refused: the box turns red and
+says &quot;One word, without spaces.&quot; The name is used in two places, from the next connection on:</p>
+<ul>
+<li><strong>A saved session with no username.</strong> The <strong>Login as</strong> box opens with this name already
+filled in. See <a href="ssh-login.html#when-no-username-is-saved">When no username is saved</a>.</li>
+<li><strong>Quick Connect.</strong> You can type a server on its own, such as <code>192.168.1.20</code>, and ZavikTerm
+logs in under this name. A user you type in front, as in <code>admin@192.168.1.20</code>, still wins.
+See <a href="quick-connect.html">Quick Connect and quick search</a>.</li>
+</ul>
+<p>It is never used for remote desktop sessions. To have no default again, empty the box.</p>
+<h2 id="show-files-after-an-ssh-login">Show Files after an SSH login</h2>
+<p><strong>Show Files after an SSH login</strong> is off to begin with. Switched on, the sidebar turns to the
+<a href="files.html">Files list</a> each time a new SSH tab has logged in. That covers a saved session,
+Quick Connect, <strong>Open in new tab</strong> and <strong>Duplicate tab</strong>.</p>
+<ul>
+<li>A hidden sidebar stays hidden. Only the list it will show changes.</li>
+<li>Splitting a tab, or opening another session inside an area, uses the connection the tab
+already has and does not change the sidebar. Neither does <strong>Reconnect</strong>.</li>
+</ul>
+<p>The switch applies from the next login.</p>
+<h2 id="keep-file-dates-in-transfers">Keep file dates in transfers</h2>
+<p><strong>Keep file dates in transfers</strong> is off to begin with: a copied file gets the date and time of
+the copy. Switched on, each uploaded or downloaded file keeps the &quot;modified&quot; date of its
+original.</p>
+<ul>
+<li>If a server refuses the date, the file is still copied and the transfer still counts as
+done.</li>
+<li>Only files are dated this way, not folders.</li>
+<li>The switch applies to transfers you start from now on. One already waiting in the list
+keeps the choice it was started with.</li>
+</ul>
+<p>See <a href="file-transfers.html#file-dates">Copying files to and from a server</a>.</p>
+<h2 id="the-host-key-check-is-not-here">The host key check is not here</h2>
+<blockquote>
+<p><strong>A server&#39;s host key is always checked before logging in.</strong> That is not a setting, and
+there is no way to switch it off. See <a href="host-keys.html">The host key check</a>.</p>
+</blockquote>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="ssh-login.html">Logging in to a server</a></li>
+<li><a href="settings-passwords.html">Saved passwords</a></li>
+<li><a href="file-transfers.html">Copying files to and from a server</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="settings-terminal.html"><span>Previous</span>Terminal settings</a><a class="site-step site-step-next" href="settings-display.html"><span>Next</span>Display settings</a></div>
+</main>
+</div>
+</body>
+</html>

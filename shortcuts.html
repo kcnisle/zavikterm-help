@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Keyboard shortcuts · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html" aria-current="page">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Reference</p>
+<article class="help-page">
+<h1 id="keyboard-shortcuts">Keyboard shortcuts</h1>
+<p>ZavikTerm&#39;s own shortcuts all begin with <code>Ctrl+Shift</code>. That leaves every other key to the
+shell, so <code>Ctrl+C</code>, <code>Ctrl+D</code>, <code>Ctrl+R</code> and the rest work in a terminal as they always do.</p>
+<h2 id="the-ones-you-can-change">The ones you can change</h2>
+<p>These ten are <code>Ctrl+Shift</code> and a letter. The letters below are the standard ones.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Ctrl+Shift+T</code></td>
+<td>New tab, with a terminal on this computer</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+W</code></td>
+<td>Close the session you are working in</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+C</code></td>
+<td>Copy the selected text</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+V</code></td>
+<td>Paste</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+F</code></td>
+<td>Find in the terminal</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+P</code></td>
+<td>Quick search for a saved session</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+D</code></td>
+<td>Split right</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+E</code></td>
+<td>Split down</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+B</code></td>
+<td>Broadcast on or off</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+N</code></td>
+<td>New session inside the area you are working in</td>
+</tr>
+</tbody></table>
+<h3 id="changing-a-letter">Changing a letter</h3>
+<p>Open <strong>Settings</strong> and go to the <strong>Shortcuts</strong> tab.</p>
+<p><img src="pictures/settings-shortcuts.png" alt="The Shortcuts tab of the Settings box, listing each shortcut with Change, Off and Reset" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Shortcuts tab.</span></p>
+<ul>
+<li><strong>Change</strong>, then press <code>Ctrl+Shift</code> and the new letter.</li>
+<li><strong>Off</strong> switches a shortcut off altogether.</li>
+<li><strong>Reset</strong> puts one back to its standard letter. <strong>Reset all shortcuts</strong> does all ten.</li>
+</ul>
+<p>Two shortcuts cannot share a letter, and the box tells you when a letter is taken. Wherever
+ZavikTerm names a shortcut, in a tooltip or a menu, it shows the letter you chose.</p>
+<h2 id="the-fixed-ones">The fixed ones</h2>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Ctrl+Tab</code></td>
+<td>Next tab</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+Tab</code></td>
+<td>Previous tab</td>
+</tr>
+<tr>
+<td><code>Alt</code> + an arrow key</td>
+<td>Move to the neighbouring area, while the tab is split</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+PageDown</code></td>
+<td>Next session inside the area, while it holds two or more</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+PageUp</code></td>
+<td>Previous session inside the area</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+=</code></td>
+<td>Larger terminal text</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+-</code></td>
+<td>Smaller terminal text</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+0</code></td>
+<td>Terminal text back to its normal size</td>
+</tr>
+<tr>
+<td><code>F11</code></td>
+<td>Fullscreen on or off</td>
+</tr>
+</tbody></table>
+<p><code>Alt</code> with an arrow, and <code>Ctrl+Shift+PageDown</code> and <code>PageUp</code>, are taken by ZavikTerm only
+when they have something to do. At other times they go to the shell.</p>
+<h2 id="in-the-files-list">In the Files list</h2>
+<p>These work while the <a href="files.html">Files list</a> is selected:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arrow keys, <code>Home</code>, <code>End</code></td>
+<td>Move through the list</td>
+</tr>
+<tr>
+<td><code>Enter</code></td>
+<td>Open the folder, or edit the file</td>
+</tr>
+<tr>
+<td><code>Backspace</code></td>
+<td>Up one folder</td>
+</tr>
+<tr>
+<td><code>F2</code></td>
+<td>Rename</td>
+</tr>
+<tr>
+<td><code>Delete</code></td>
+<td>Delete, after asking</td>
+</tr>
+</tbody></table>
+<h2 id="where-each-is-explained">Where each is explained</h2>
+<ul>
+<li>Tabs and their keys: <a href="tabs.html">Tabs</a></li>
+<li>Splitting and Broadcast: <a href="split-areas.html">Split areas and Broadcast</a></li>
+<li>Copy, paste and find: <a href="copy-paste.html">Copy, paste and find</a></li>
+<li>Quick search: <a href="quick-connect.html">Quick Connect and quick search</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="settings-backup.html"><span>Previous</span>Backup and restore</a></div>
+</main>
+</div>
+</body>
+</html>

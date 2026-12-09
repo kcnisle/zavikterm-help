@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Package manager · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html" aria-current="page">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="package-manager">Package manager</h1>
+<p><strong>Package manager</strong> shows the programs installed on this computer and the updates waiting for
+them, and lets you install, upgrade or remove one. It works through the system&#39;s own package
+manager: <code>winget</code> on Windows, <code>apt</code> on Linux. It is in the <strong>System</strong> group of the
+<a href="tools.html">Tools list</a>, and the icon row&#39;s <strong>Packages</strong> button opens it too. The Tools list
+page explains what every tool shares: its tab, the <strong>?</strong>, the window of its own and how the
+lists sort.</p>
+<p><img src="pictures/tool-packages.png" alt="The Package manager on its Search list, with the results of a search of the catalogue" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">A search of the catalogue. Click a result and Install… appears beside the search box.</span></p>
+<h2 id="the-three-lists">The three lists</h2>
+<p>The buttons at the left of the bar choose what you see:</p>
+<ul>
+<li><strong>Installed</strong>: everything the package manager has installed.</li>
+<li><strong>Updates</strong>: only the installed packages with a newer version waiting. The button shows how
+many, such as <strong>Updates (3)</strong>.</li>
+<li><strong>Search</strong>: what the package manager&#39;s catalogue offers.</li>
+</ul>
+<p>Every list has the same columns: <strong>Name</strong>, <strong>Id</strong> (what the package manager itself calls the
+package), <strong>Version</strong>, <strong>Update</strong> (the newer version, in green, where one waits) and
+<strong>Source / summary</strong>. That last column is where the package came from on Windows, and a
+one-line description on Linux.</p>
+<p>The first reading starts when you open the tool. <code>winget</code> can take a few seconds, and the
+right end of the bar says that it is reading meanwhile. Afterwards it counts, such as
+<code>214 installed, 3 updates waiting</code>.</p>
+<p>On <strong>Installed</strong> and <strong>Updates</strong>, type in the <strong>Filter by name</strong> box to narrow the list. Part
+of a name, an id or a summary is enough.</p>
+<h2 id="searching-the-catalogue">Searching the catalogue</h2>
+<ol>
+<li>Click <strong>Search</strong>.</li>
+<li>Type a name in the box and press <code>Enter</code>, or click the <strong>Search</strong> button beside it.</li>
+</ol>
+<p>On Linux the search looks at package names only. <strong>Nothing matched.</strong> means the catalogue has
+no such name.</p>
+<h2 id="installing-upgrading-and-removing">Installing, upgrading and removing</h2>
+<p>Click a line. Its name appears beside the box, with the buttons that fit:</p>
+<ul>
+<li><strong>Install…</strong> on a search result.</li>
+<li><strong>Upgrade…</strong> on an installed package with an update waiting.</li>
+<li><strong>Remove…</strong> on any installed package. A box asks first; click <strong>Remove</strong> to go ahead.</li>
+<li><strong>Upgrade all…</strong>, in the bar of the <strong>Updates</strong> list, upgrades everything that has an update
+waiting. On Linux it first has <code>apt</code> fetch its newest list of versions.</li>
+</ul>
+<p>None of these works out of sight. Each opens a new terminal tab, types the package manager&#39;s
+command there and starts it, so you see every line and can answer what it asks:</p>
+<ul>
+<li>On Windows, the question whether to allow changes.</li>
+<li>On Linux, your password for <code>sudo</code>, and anything <code>apt</code> itself asks.</li>
+</ul>
+<blockquote>
+<p><strong>Check the line you clicked.</strong> <strong>Install…</strong>, <strong>Upgrade…</strong> and <strong>Upgrade all…</strong> start their
+command at once. Only <strong>Remove…</strong> asks first.</p>
+</blockquote>
+<p>When the command has finished, come back to the tool and click <strong>Refresh</strong>. The lists do not
+update by themselves. The terminal tab stays open until you close it.</p>
+<h2 id="when-a-list-is-empty">When a list is empty</h2>
+<ul>
+<li><strong>Everything is up to date.</strong> The <strong>Updates</strong> list has nothing waiting.</li>
+<li><strong>A line asking you to type a name and press Search.</strong> No search has been made yet.</li>
+<li><strong>A red line under the bar</strong> gives the reason a reading or a search failed: for example,
+the package manager is not installed on this computer, or it took longer than three minutes
+to answer. Click <strong>Refresh</strong> to read the installed list again.</li>
+</ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="terminals.html">Opening a terminal on this computer</a></li>
+<li><a href="tool-processes.html">Running processes</a></li>
+<li><a href="tools.html">The Tools list</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-hardware.html"><span>Previous</span>Hardware</a><a class="site-step site-step-next" href="tool-editor.html"><span>Next</span>Text editor</a></div>
+</main>
+</div>
+</body>
+</html>

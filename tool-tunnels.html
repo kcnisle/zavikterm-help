@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SSH tunnels · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html" aria-current="page">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="ssh-tunnels">SSH tunnels</h1>
+<p>A tunnel carries one port through an SSH login. A port is the numbered door a program listens
+at, such as 80 for a web page. With a tunnel you can reach something only the server can see,
+and whatever travels through it is encrypted on the way. SSH tunnels is in the Tools list, in
+the <strong>Network</strong> group. What every tool has in common is on <a href="tools.html">The Tools list</a>.</p>
+<p><img src="pictures/tool-tunnels.png" alt="The SSH tunnels list with one saved tunnel, stopped" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The list with one saved tunnel, ready to start.</span></p>
+<h2 id="the-three-kinds">The three kinds</h2>
+<ul>
+<li><strong>Local.</strong> A port on this computer leads, through the server, to a machine the server can
+reach. Example: a router&#39;s settings page that only the server can see. Port <code>8080</code> here
+leads to <code>192.168.1.1</code> port <code>80</code>, and you open <code>localhost:8080</code> in your browser. It is also
+the way to carry VNC safely: port <code>5901</code> here leads to <code>localhost</code> port <code>5900</code> on the
+server, and your <a href="remote-desktops.html">remote desktop session</a> connects to <code>localhost</code> port
+<code>5901</code>.</li>
+<li><strong>Remote.</strong> A port on the server leads back to a machine this computer can reach. Example:
+a page served from this computer on port <code>8080</code> becomes reachable on the server, at the
+port you choose there.</li>
+<li><strong>Dynamic (SOCKS).</strong> A SOCKS proxy on this computer. A SOCKS proxy is a go-between that a
+browser or program can be told to send its connections through. Point a browser at
+<code>localhost</code> port <code>1080</code> and it reaches the server&#39;s network as if it sat there. The proxy
+asks for no password of its own.</li>
+</ul>
+<h2 id="adding-a-tunnel">Adding a tunnel</h2>
+<p>A tunnel goes through a <a href="saved-sessions.html#saving-a-server">saved session</a>, so save the
+server first.</p>
+<ol>
+<li>Click <strong>New tunnel…</strong>.</li>
+<li>Type a <strong>Name</strong>.</li>
+<li>Under <strong>Through saved session</strong>, choose the session to log in with.</li>
+<li>Choose the <strong>Kind</strong>. A line under it says what that kind does.</li>
+<li>Type the <strong>Port on this PC</strong> (for Remote, the <strong>Port on the server</strong>).</li>
+<li>For Local and Remote, fill in <strong>Leads to host</strong> and <strong>Port</strong>. For Local the host is named
+as the server sees it, so <code>localhost</code> there means the server itself. For Remote it is
+named as this computer sees it.</li>
+<li>Click <strong>Add tunnel</strong>.</li>
+</ol>
+<p>If something is missing, a red line says what. A tunnel keeps no password. The login uses
+whatever the saved session uses.</p>
+<h2 id="starting-and-stopping">Starting and stopping</h2>
+<p>Click <strong>Start</strong> on the tunnel&#39;s row. ZavikTerm logs in exactly as it does for a terminal, on
+a connection of its own, so you may see the <a href="host-keys.html">host key check</a> and the
+<a href="ssh-login.html#the-boxes-that-ask-you-something">boxes that ask for a password</a>.</p>
+<p>The label at the left of the row shows where things stand:</p>
+<ul>
+<li><strong>STOPPED</strong>: not in use.</li>
+<li><strong>CONNECTING</strong>: logging in.</li>
+<li><strong>RUNNING</strong>: ready. The row also says how many connections are in use.</li>
+</ul>
+<p><strong>Stop</strong> closes the tunnel and its connection. If a tunnel ends without you stopping it, the
+row shows <strong>Stopped on its own:</strong> in red with the reason, for example that the SSH
+connection was lost or that the port could not be opened.</p>
+<p>Every tunnel stops when ZavikTerm closes, and none starts by itself when ZavikTerm starts.</p>
+<p>If the row says <strong>through a deleted session</strong>, the saved session is gone and <strong>Start</strong> is
+greyed out. Click <strong>Edit</strong> and choose another.</p>
+<h2 id="other-machines-may-use-it-too">Other machines may use it too</h2>
+<p>Normally the port on this computer answers this computer only. Tick <strong>Other machines may use
+it too</strong> and it answers every machine on your networks.</p>
+<blockquote>
+<p><strong>Think before you tick it.</strong> Anything on your networks could use the port while the tunnel
+runs, and so reach whatever the tunnel leads to. A Dynamic tunnel opened this way lets them
+onto the server&#39;s whole network.</p>
+</blockquote>
+<p>For a Remote tunnel the box reads <strong>Listen on all the server&#39;s addresses</strong>. Anything that can
+reach the server could then use the port. The server&#39;s own settings may still refuse this.</p>
+<h2 id="changing-and-removing">Changing and removing</h2>
+<ul>
+<li><strong>Edit</strong> works only while the tunnel is stopped. Change what you need and click <strong>Save
+changes</strong>.</li>
+<li><strong>Forget</strong> removes the tunnel after asking, stopping it first if it runs. The saved session
+is not touched.</li>
+</ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="saved-sessions.html">Saved sessions</a></li>
+<li><a href="ssh-login.html">Logging in to a server</a></li>
+<li><a href="tool-servers.html">Servers</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-servers.html"><span>Previous</span>Servers</a><a class="site-step site-step-next" href="tool-portscan.html"><span>Next</span>Port scanner</a></div>
+</main>
+</div>
+</body>
+</html>

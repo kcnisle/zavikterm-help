@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Logging in to a server · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html" aria-current="page">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Sessions</p>
+<article class="help-page">
+<h1 id="logging-in-to-a-server">Logging in to a server</h1>
+<p>When you open a saved session or use Quick Connect, ZavikTerm does three things in order:</p>
+<ol>
+<li>It reaches the server. If nothing answers within 15 seconds it stops and says so.</li>
+<li>It checks that the server is the one you expect. This is the
+<a href="host-keys.html">host key check</a>, and it always happens.</li>
+<li>It logs you in, by the method saved with the session.</li>
+</ol>
+<p>The new tab wears an <code>SSH</code> badge. Once you are logged in, the status bar shows the server&#39;s
+address and how many milliseconds a signal takes to get there and back.</p>
+<h2 id="the-four-ways-to-log-in">The four ways to log in</h2>
+<p>You choose one under <strong>Authentication</strong> when you <a href="saved-sessions.html">save the session</a>.</p>
+<ul>
+<li><strong>SSH agent.</strong> A program on your computer that holds your keys, so you never type anything.
+On Windows this is the OpenSSH agent or Pageant. Choose this if you already use one.</li>
+<li><strong>Private key file.</strong> A key file on this computer, such as <code>id_ed25519</code>. If the key is
+protected by a passphrase, ZavikTerm asks for it.</li>
+<li><strong>Keyboard-interactive.</strong> The server asks its own questions and ZavikTerm shows each one.
+This is the choice for servers that want a one-time code as well as a password.</li>
+<li><strong>Password.</strong> ZavikTerm asks for the password of that user on that server.</li>
+</ul>
+<p>If you do not have a key yet, the <strong>SSH key generator</strong> in the Tools list makes one.</p>
+<h2 id="the-boxes-that-ask-you-something">The boxes that ask you something</h2>
+<p>Each box says at the top what is being asked, with a coloured label, and which server is
+asking.</p>
+<p><img src="pictures/password-box.png" alt="The box that asks for a password, naming the user and the server" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">A password box. The label at the top left says what kind of answer is wanted.</span></p>
+<ul>
+<li><strong>Password</strong> (blue label): the user&#39;s password on that server.</li>
+<li><strong>One-time code</strong> (amber label): the code from your authenticator app or token.</li>
+<li><strong>Key passphrase</strong>: the passphrase that protects your key file.</li>
+<li><strong>Username</strong> (green label): which user to log in as. See below.</li>
+</ul>
+<p>Type the answer and click <strong>Continue</strong>. A wrong answer is asked for again, with a line in red
+saying so. <strong>Cancel</strong> stops the connection.</p>
+<blockquote>
+<p>What you type into these boxes is sent to the server and nowhere else. ZavikTerm does not
+write passwords to its log or to any file.</p>
+</blockquote>
+<h2 id="being-asked-less-often">Being asked less often</h2>
+<p>Tick <strong>Remember in the system credential store</strong> in the session&#39;s box. The password or
+passphrase is then kept by your operating system&#39;s own password store: Windows Credential
+Manager, or the keyring on Linux.</p>
+<p>To see what is remembered and to forget any of it, open <strong>Settings</strong> and go to the
+<strong>Passwords</strong> tab. ZavikTerm never shows a password there, only that one is kept. See
+<a href="settings-passwords.html">Saved passwords</a>.</p>
+<h2 id="when-no-username-is-saved">When no username is saved</h2>
+<p>A session saved with an empty <strong>Username</strong> asks who to log in as, every time.</p>
+<p><img src="pictures/login-as.png" alt="The box that asks which user to log in as" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Login as box.</span></p>
+<p>Type the user and click <strong>Continue</strong>. This suits a server you log in to under different
+names. Because the password depends on the name you type, a password is never remembered for
+such a session.</p>
+<h2 id="logging-in-as-root">Logging in as root</h2>
+<p>When you log in as the user <code>root</code>, the tab&#39;s top line and badge turn amber instead of blue,
+as a reminder that every command has full power over that server.</p>
+<h2 id="a-server-behind-another-server">A server behind another server</h2>
+<p>Some servers can only be reached by logging in to another one first. Save both, then open the
+box of the server at the far end and choose the other under <strong>Connect through</strong>. ZavikTerm
+logs in to the one in between first. You are asked about each server&#39;s host key and login
+separately, and each box names the server it is about.</p>
+<h2 id="when-the-connection-is-lost">When the connection is lost</h2>
+<p>A tab whose connection has ended stays open, so you can still read what was on screen. It
+shows a red mark, and a <strong>Reconnect</strong> button appears in it. ZavikTerm never reconnects by
+itself. Click <strong>Reconnect</strong> to log in again in the same tab.</p>
+<p>ZavikTerm sends the server a small signal every 30 seconds to keep an idle connection open.
+The interval can be changed, or the signal switched off, in <strong>Settings</strong> on the
+<a href="settings-ssh.html"><strong>SSH</strong> tab</a>.</p>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="quick-connect.html"><span>Previous</span>Quick Connect and quick search</a><a class="site-step site-step-next" href="host-keys.html"><span>Next</span>The host key check</a></div>
+</main>
+</div>
+</body>
+</html>

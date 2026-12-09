@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ASCII table · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html" aria-current="page">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="ascii-table">ASCII table</h1>
+<p>ASCII is the basic set of 128 characters that every computer agrees on: the English letters,
+the digits, punctuation and some invisible control characters. Each has a number, called its
+code. This table is for looking up the code of a character, or the character behind a code
+that a manual or a program mentions. It is in the Tools list, under <strong>Office</strong>.</p>
+<p>What all tools share is on <a href="tools.html">The Tools list</a>.</p>
+<p><img src="pictures/tool-ascii.png" alt="The ASCII table with a search typed and the matching rows below" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The table narrowed down by a search.</span></p>
+<h2 id="the-columns">The columns</h2>
+<ul>
+<li><strong>Dec</strong>: the code as an ordinary number, from 0 to 127.</li>
+<li><strong>Hex</strong>: the same code in hexadecimal, two digits, such as <code>41</code>.</li>
+<li><strong>Oct</strong>: the same code in octal, three digits, such as <code>101</code>.</li>
+<li><strong>Char</strong>: the character itself.</li>
+<li><strong>Name</strong>: what it is. Letters read <code>Letter A</code>, digits <code>Digit 7</code>, and punctuation <code>Symbol</code>.</li>
+</ul>
+<p>Characters that cannot be seen have a short name in the <strong>Char</strong> column instead: <code>SP</code> for a
+space, <code>ESC</code> for Escape, <code>LF</code> for a new line, <code>DEL</code> for Delete and so on. Their full names are
+in the <strong>Name</strong> column, and a few also say which key sends them, such as
+<code>End of text (Ctrl+C)</code>.</p>
+<p>Click a column heading to sort by it. Click again to reverse the order.</p>
+<h2 id="searching">Searching</h2>
+<p>Type in the box at the top. The table narrows as you type, and the count at the right, such
+as <code>1 of 128 characters</code>, says how many rows are left. Empty the box to see everything again.</p>
+<p>You can type four kinds of thing:</p>
+<ul>
+<li><strong>One character</strong>, such as <code>A</code> or <code>~</code>. You get that character&#39;s row. Capital and small
+letters are different characters.</li>
+<li><strong>A decimal code</strong>, such as <code>65</code>.</li>
+<li><strong>A hex code</strong>, written with <code>0x</code> in front, such as <code>0x41</code>. Without the <code>0x</code> it is read as a
+decimal number or a name. Capital and small letters both work here.</li>
+<li><strong>Part of a name</strong>, such as <code>tab</code>, <code>feed</code> or <code>escape</code>, or a whole short name such as <code>esc</code>
+or <code>lf</code>. Capital and small letters make no difference.</li>
+</ul>
+<p>Some searches worth knowing:</p>
+<ul>
+<li><code>letter</code>, <code>digit</code> or <code>symbol</code> lists every character of that kind.</li>
+<li><code>ctrl</code> lists the control characters that name a key.</li>
+<li>A single space finds the space character.</li>
+<li>A single digit finds two rows. <code>7</code> is both the character 7, whose code is 55, and the code
+7, which is the bell.</li>
+</ul>
+<h2 id="when-nothing-is-found">When nothing is found</h2>
+<p>The list is empty and the count reads <code>0 of 128 characters</code>. Check these:</p>
+<ul>
+<li><strong>A hex code needs <code>0x</code>.</strong> <code>41</code> alone is looked up as decimal 41, which is <code>)</code>.</li>
+<li><strong>Short names must be whole.</strong> <code>dc</code> finds nothing, but <code>dc1</code> finds Device control 1. Parts
+of words only match the <strong>Name</strong> column.</li>
+<li><strong>The table stops at 127.</strong> Accented letters, currency signs other than <code>$</code>, and emoji are
+not ASCII, so they are not in it.</li>
+</ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="tool-editor.html">Text editor</a></li>
+<li><a href="tools.html">The Tools list</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-compare.html"><span>Previous</span>File compare</a><a class="site-step site-step-next" href="tool-wol.html"><span>Next</span>Wake on LAN</a></div>
+</main>
+</div>
+</body>
+</html>

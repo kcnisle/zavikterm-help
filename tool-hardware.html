@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hardware · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html" aria-current="page">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="hardware">Hardware</h1>
+<p><strong>Hardware</strong> is a report on this computer: what it is, and what is in it. It is useful when
+someone asks which processor you have or how much disk is free, and you want to paste the
+answer. It is in the <strong>System</strong> group of the <a href="tools.html">Tools list</a>. That page also explains
+what every tool shares: its tab, the <strong>?</strong> and the window of its own.</p>
+<p><img src="pictures/tool-hardware.png" alt="The top of the Hardware report, with the Computer, Processor and Memory sections" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The top of the report: the computer, its processor and its memory.</span></p>
+<h2 id="what-the-report-holds">What the report holds</h2>
+<p><strong>Computer</strong></p>
+<ul>
+<li><strong>Name</strong>: the computer&#39;s name on the network.</li>
+<li><strong>System</strong>: the operating system, as it names itself.</li>
+<li><strong>Kernel</strong> and <strong>Architecture</strong>: the version of the system&#39;s core, and the kind of
+processor it is built for.</li>
+<li><strong>Up for</strong>: how long the computer has been running since it was last started.</li>
+</ul>
+<p><strong>Processor</strong></p>
+<ul>
+<li><strong>Model</strong> and <strong>Vendor</strong>: which processor it is, and who made it.</li>
+<li><strong>Cores</strong>: how many real cores it has (physical), and how many the system can use at once
+(logical).</li>
+<li><strong>Speed</strong>: the processor&#39;s speed, in GHz or MHz.</li>
+</ul>
+<p><strong>Memory</strong></p>
+<ul>
+<li><strong>RAM</strong>: how much memory is in use, of how much there is.</li>
+<li><strong>Swap</strong>: the same for the disk space the system uses as overflow memory. It says <code>none</code>
+when the computer has none.</li>
+</ul>
+<p><strong>Temperature sensors</strong></p>
+<p>Each sensor with its reading in °C. Often this section says <strong>None reported to this user.</strong>
+Many computers show their sensors only to an administrator. On Windows, administrator rights
+are needed.</p>
+<p><strong>Disks</strong></p>
+<p>One line for each disk: where it is <strong>Mounted at</strong> (a drive letter on Windows, a folder on
+Linux), its <strong>Label</strong>, its <strong>Type</strong> (<code>SSD</code>, <code>HDD</code> or <code>Unknown</code>), its <strong>File system</strong>, how
+much is <strong>Free</strong> and its <strong>Size</strong>. The words <code>removable</code> and <code>read-only</code> follow where they
+apply.</p>
+<p><strong>Network adapters</strong></p>
+<p>One line for each adapter: its <strong>Name</strong>, its <strong>State</strong> (<code>Up</code> in green, <code>Down</code> or <code>Unknown</code>),
+its <strong>MAC</strong> (the hardware address), its <strong>Addresses</strong>, its <strong>MTU</strong> (the largest packet it
+sends), and how much it has <strong>Received</strong> and <strong>Sent</strong>.</p>
+<p>There is no graphics card in the report. ZavikTerm cannot see it.</p>
+<h2 id="the-two-buttons">The two buttons</h2>
+<ul>
+<li><strong>Refresh</strong> reads everything again. The report does not update by itself, so the memory in
+use, the free disk space and the sent and received counts are those of the last reading.
+<strong>Reading…</strong> shows at the right end of the bar while it works.</li>
+<li><strong>Copy as text</strong> puts the whole report on the clipboard as plain text, one section under
+each heading, ready to paste into a note or an email. <strong>Copied.</strong> appears when it is done.
+Sensors that report them have their highest and critical temperatures in the copied text
+too.</li>
+</ul>
+<h2 id="when-something-is-missing">When something is missing</h2>
+<ul>
+<li><code>unknown</code>, a <code>?</code> for the number of real cores, or <code>no reading</code> beside a sensor means
+the system did not tell ZavikTerm that value.</li>
+<li><strong>None reported.</strong> under Disks or Network adapters means the system listed none.</li>
+<li><strong>A red line under the buttons</strong> means the report could not be read, or could not be copied
+to the clipboard. The line says which.</li>
+</ul>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="tool-processes.html">Running processes</a> shows which programs are using the processor and
+memory now.</li>
+<li><a href="tool-ports.html">Open network ports</a></li>
+<li><a href="tools.html">The Tools list</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-ports.html"><span>Previous</span>Open network ports</a><a class="site-step site-step-next" href="tool-packages.html"><span>Next</span>Package manager</a></div>
+</main>
+</div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Display settings · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html" aria-current="page">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Settings</p>
+<article class="help-page">
+<h1 id="display-settings">Display settings</h1>
+<p>The <strong>Display</strong> tab of the <a href="settings.html">Settings box</a> arranges the window: which view it is
+in, how large everything is drawn, where the sidebar sits, and what each tab shows. Every
+change on this tab shows at once.</p>
+<p><img src="pictures/settings-display.png" alt="The Display tab of the Settings box with its five settings" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The Display tab.</span></p>
+<h2 id="view">View</h2>
+<p><strong>View</strong> switches between the two layouts of the window.</p>
+<ul>
+<li><strong>Normal</strong>: the icon row runs across the top of the window. This is how it starts.</li>
+<li><strong>Compact</strong>: no icon row. The tab row carries the shell and split buttons as words, which
+leaves more room for the terminal.</li>
+</ul>
+<p>The <strong>Compact</strong> button at the right end of the icon row, and the small button with two arrows
+that brings the Normal view back, make the same choice. In the Compact view you open
+<strong>Settings</strong> with the small gear at the right end of the tab row. See
+<a href="getting-started.html#normal-view-and-compact-view">Normal view and Compact view</a>.</p>
+<h2 id="interface-size">Interface size</h2>
+<p><strong>Interface size</strong> makes everything in the window larger or smaller, as zooming does in a web
+browser. The choices are <strong>90%</strong>, <strong>100%</strong>, <strong>110%</strong>, <strong>125%</strong> and <strong>150%</strong>. It starts at
+100%.</p>
+<p>Everything scales together: the icon row, the tabs, the sidebar, every box, and the text in
+the terminals too. To change only the terminal text, use <strong>Text size</strong> on the <strong>Terminal</strong> tab
+instead. See <a href="settings-terminal.html">Terminal settings</a>.</p>
+<p>A window that a tool or a remote desktop was popped out into takes the chosen size when it
+opens. It does not follow a later change until you open it again.</p>
+<h2 id="sidebar">Sidebar</h2>
+<p><strong>Sidebar</strong> puts the sidebar <strong>On the left</strong> or <strong>On the right</strong> of the window. It starts on
+the left.</p>
+<p>The edge you drag to make it wider moves with it. So does the <code>☰</code> button that hides it and
+brings it back: with the sidebar on the right, that button is the last thing at the right end
+of the tab row.</p>
+<h2 id="numbers-on-tabs">Numbers on tabs</h2>
+<p><strong>Numbers on tabs</strong> is off to begin with. Switched on, each tab in the top row gets a small
+1, 2, 3 in front of its name, so you can tell tabs apart at a glance.</p>
+<ul>
+<li>Tool tabs and pinned tabs are numbered too.</li>
+<li>The numbers follow the tabs as you move or close them.</li>
+<li>The Home tab has no number, and neither do the small tabs inside a split area.</li>
+</ul>
+<p>The numbers only show where a tab stands. There are no keys that jump to a numbered tab.</p>
+<h2 id="close-button-on-tabs">Close button on tabs</h2>
+<p><strong>Close button on tabs</strong> decides when a tab shows its <code>×</code>.</p>
+<ul>
+<li><strong>When the mouse is over the tab</strong>: the <code>×</code> appears as you point at a tab. The tab in front
+may show its <code>×</code> all the time. This is how it starts.</li>
+<li><strong>Always</strong>: every tab shows its <code>×</code>.</li>
+<li><strong>Never</strong>: no tab shows a <code>×</code>, in the top row or inside a split area.</li>
+</ul>
+<p>With <strong>Never</strong> chosen you can still close a tab: click it with the middle mouse button,
+right-click it and click <strong>Close tab</strong>, or press <code>Ctrl+Shift+W</code>.</p>
+<p>A pinned tab has no <code>×</code> whichever you choose. The pop-out button on a tool&#39;s tab is not
+affected either.</p>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="getting-started.html">A first look at ZavikTerm</a></li>
+<li><a href="tabs.html">Tabs</a></li>
+<li><a href="settings-toolbar.html">Toolbar settings</a>, for the buttons of the icon row</li>
+<li><a href="settings-terminal.html">Terminal settings</a>, for text size and colours</li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="settings-ssh.html"><span>Previous</span>SSH settings</a><a class="site-step site-step-next" href="settings-toolbar.html"><span>Next</span>Toolbar settings</a></div>
+</main>
+</div>
+</body>
+</html>

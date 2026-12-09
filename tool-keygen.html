@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>SSH key generator · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html" aria-current="page">SSH key generator</a></li><li><a href="tool-servers.html">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="ssh-key-generator">SSH key generator</h1>
+<p>The SSH key generator makes a new key pair for logging in to servers without a password. It is
+in the Tools list, under <strong>Network</strong>.</p>
+<p>What all tools share is on <a href="tools.html">The Tools list</a>.</p>
+<p><img src="pictures/tool-keygen.png" alt="The key generator's form: key type, label and two passphrase boxes" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The form: choose a key type, add a label and a passphrase if you want them, then generate.</span></p>
+<h2 id="what-a-key-pair-is">What a key pair is</h2>
+<p>A key pair is two files that belong together. The <strong>public key</strong> goes on every server you want
+to log in to, and the <strong>private key</strong> stays on this computer and proves that you are you.</p>
+<blockquote>
+<p><strong>Keep the private key to yourself.</strong> Anyone who has that file can log in as you. Never send
+it to anyone or copy it to a server. Only the public key is meant to be handed out.</p>
+</blockquote>
+<h2 id="making-a-key">Making a key</h2>
+<ol>
+<li>Choose the <strong>Key type</strong>:<ul>
+<li><strong>Ed25519 (recommended)</strong> is modern, short and fast.</li>
+<li><strong>RSA 4096</strong> is for older servers that do not accept Ed25519.</li>
+</ul>
+</li>
+<li>Type a <strong>Label</strong> if you like, such as <code>you@this-pc</code>. It is saved inside the public key and
+helps you tell your keys apart later. It may be up to 200 characters, on one line.</li>
+<li>Type a <strong>Passphrase</strong> if you like, and the same again in <strong>Passphrase again</strong>.</li>
+<li>Click <strong>Generate and save…</strong>. The system&#39;s Save box asks where to put the private key.
+Pick a folder and a name and save.</li>
+</ol>
+<p>An RSA key takes a few seconds to make.</p>
+<p>Two files are written: the private key under the name you chose, and the public key beside it
+under the same name with <code>.pub</code> added. So <code>id_ed25519</code> comes with <code>id_ed25519.pub</code>. Do not give
+the private key a name ending in <code>.pub</code> yourself. That is refused.</p>
+<blockquote>
+<p><strong>Do not save over a key you still use.</strong> Choosing the name of an existing key replaces it,
+and the old key cannot be brought back.</p>
+</blockquote>
+<h2 id="the-passphrase">The passphrase</h2>
+<p>A passphrase protects the private key file: whoever gets hold of the file still cannot use it
+without the passphrase. It is optional.</p>
+<ul>
+<li>Leave both boxes empty for a key without one.</li>
+<li>Otherwise it needs at least 5 characters, typed the same in both boxes.</li>
+</ul>
+<p>While the two do not match, or the passphrase is too short, an amber line says so and
+<strong>Generate and save…</strong> is greyed out.</p>
+<p>ZavikTerm does not keep the passphrase. The boxes are emptied as soon as the key is made, and
+nobody can tell you the passphrase if you forget it.</p>
+<h2 id="what-you-see-afterwards">What you see afterwards</h2>
+<p>Under the form, a green line says the key pair was saved, followed by:</p>
+<ul>
+<li><strong>Private key</strong> and <strong>Public key</strong>: where the two files are.</li>
+<li><strong>Fingerprint</strong>: a short code beginning <code>SHA256:</code> that identifies this key.</li>
+<li>A box with the public key itself, one long line, and <strong>Copy public key</strong> to put it on the
+clipboard.</li>
+</ul>
+<p>The private key is saved so that only your own user account on this computer can read it. If
+that cannot be arranged, nothing is saved and a red line says why.</p>
+<h2 id="putting-the-key-to-use">Putting the key to use</h2>
+<p>First the public key has to be on the server. Add the copied line to the file
+<code>.ssh/authorized_keys</code> in the home folder of the user you log in as, or send the line to
+whoever looks after the server. The public key is safe to send.</p>
+<p>Then tell ZavikTerm to use the key:</p>
+<ol>
+<li>Open the session&#39;s box, as described in <a href="saved-sessions.html#saving-a-server">Saved sessions</a>.</li>
+<li>Under <strong>Authentication</strong>, choose <strong>Private key file</strong>.</li>
+<li>In the <strong>Private key file</strong> box, type where the private key is. It is the <strong>Private key</strong>
+line shown after generating.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>When you connect, ZavikTerm asks for the key&#39;s passphrase if it has one. See
+<a href="ssh-login.html#the-four-ways-to-log-in">the four ways to log in</a>.</p>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="saved-sessions.html">Saved sessions</a></li>
+<li><a href="ssh-login.html">Logging in to a server</a></li>
+<li><a href="host-keys.html">The host key check</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-wol.html"><span>Previous</span>Wake on LAN</a><a class="site-step site-step-next" href="tool-servers.html"><span>Next</span>Servers</a></div>
+</main>
+</div>
+</body>
+</html>

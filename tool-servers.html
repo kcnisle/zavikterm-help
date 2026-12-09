@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Servers · ZavikTerm Help</title>
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+<header class="site-top"><a class="site-name" href="index.html">ZavikTerm <span>Help</span></a><a class="site-version-link" href="version.html">Newest version</a></header>
+<div class="site-body">
+<nav class="site-nav" aria-label="Help pages">
+<div class="site-search"><input type="search" id="site-search" aria-label="Search the help" placeholder="Search the help…" autocomplete="off"><p id="site-search-count" aria-live="polite" hidden></p></div>
+<ul id="site-search-results" aria-label="Search results" hidden></ul>
+<details id="site-list" open><summary>Pages</summary>
+<section aria-label="Start here"><h2>Start here</h2><ul><li><a href="getting-started.html">A first look at ZavikTerm</a></li><li><a href="terminals.html">Opening a terminal on this computer</a></li><li><a href="home-tab.html">The Home tab</a></li></ul></section>
+<section aria-label="Sessions"><h2>Sessions</h2><ul><li><a href="saved-sessions.html">Saved sessions</a></li><li><a href="quick-connect.html">Quick Connect and quick search</a></li><li><a href="ssh-login.html">Logging in to a server</a></li><li><a href="host-keys.html">The host key check</a></li><li><a href="remote-desktops.html">Remote desktops</a></li></ul></section>
+<section aria-label="Working in terminals"><h2>Working in terminals</h2><ul><li><a href="tabs.html">Tabs</a></li><li><a href="split-areas.html">Split areas and Broadcast</a></li><li><a href="copy-paste.html">Copy, paste and find</a></li><li><a href="macros.html">Macros</a></li></ul></section>
+<section aria-label="Files on a server"><h2>Files on a server</h2><ul><li><a href="files.html">The Files list</a></li><li><a href="file-transfers.html">Copying files to and from a server</a></li></ul></section>
+<section aria-label="Tools"><h2>Tools</h2><ul><li><a href="tools.html">The Tools list</a></li><li><a href="tool-processes.html">Running processes</a></li><li><a href="tool-ports.html">Open network ports</a></li><li><a href="tool-hardware.html">Hardware</a></li><li><a href="tool-packages.html">Package manager</a></li><li><a href="tool-editor.html">Text editor</a></li><li><a href="tool-compare.html">File compare</a></li><li><a href="tool-ascii.html">ASCII table</a></li><li><a href="tool-wol.html">Wake on LAN</a></li><li><a href="tool-keygen.html">SSH key generator</a></li><li><a href="tool-servers.html" aria-current="page">Servers</a></li><li><a href="tool-tunnels.html">SSH tunnels</a></li><li><a href="tool-portscan.html">Port scanner</a></li><li><a href="tool-netscan.html">Network scanner</a></li><li><a href="games.html">Games</a></li></ul></section>
+<section aria-label="Settings"><h2>Settings</h2><ul><li><a href="settings.html">The Settings box</a></li><li><a href="settings-general.html">General settings</a></li><li><a href="settings-terminal.html">Terminal settings</a></li><li><a href="settings-ssh.html">SSH settings</a></li><li><a href="settings-display.html">Display settings</a></li><li><a href="settings-toolbar.html">Toolbar settings</a></li><li><a href="settings-passwords.html">Saved passwords</a></li><li><a href="settings-backup.html">Backup and restore</a></li></ul></section>
+<section aria-label="Reference"><h2>Reference</h2><ul><li><a href="shortcuts.html">Keyboard shortcuts</a></li></ul></section>
+</details>
+</nav>
+<main class="site-main">
+<p class="site-group">Tools</p>
+<article class="help-page">
+<h1 id="servers">Servers</h1>
+<p>Servers lets this computer hand out files, or a command line, to other machines on your own
+network: a printer that scans to FTP, a switch that fetches its firmware by TFTP, a laptop
+that needs one file. It is in the Tools list, in the <strong>Network</strong> group. What every tool has in
+common is on <a href="tools.html">The Tools list</a>.</p>
+<p><img src="pictures/tool-servers.png" alt="The HTTP file server's card, stopped, with its settings open" data-help-picture tabindex="0" role="button" title="Click to enlarge"><span class="help-caption">The HTTP card, stopped, with its settings showing: a folder has been chosen and is not saved yet.</span></p>
+<h2 id="the-screen">The screen</h2>
+<p>The top line, <strong>This computer on the network:</strong>, shows this computer&#39;s addresses. Under it
+are four sub-tabs: <strong>HTTP</strong>, <strong>TFTP</strong>, <strong>FTP</strong> and <strong>Telnet</strong>. The dot on a sub-tab is green
+while that server runs. Each sub-tab shows one card:</p>
+<ul>
+<li>Its name, <strong>RUNNING</strong> or <strong>STOPPED</strong>, and its port. A port is the numbered door on this
+computer that the server listens at.</li>
+<li><strong>Start</strong> or <strong>Stop</strong>, and <strong>Settings</strong>, which opens and closes the settings.</li>
+<li>While it runs, <strong>Other machines use:</strong> shows what to type on the other machine, such as
+<code>http://192.168.1.20:8080/</code>, and <strong>Sharing:</strong> names the folder.</li>
+<li><strong>Recent activity</strong> lists who connected and what was fetched or refused: six lines, or the
+last 100 with <strong>Show all</strong>. It never holds a file&#39;s contents or anything typed.</li>
+</ul>
+<h2 id="rules-all-four-share">Rules all four share</h2>
+<ul>
+<li><strong>Your private network only.</strong> A server answers only private addresses, the kind a home
+router gives out, such as <code>192.168.1.20</code>, and this computer itself. Everyone else is
+refused, so nothing is served to the internet.</li>
+<li><strong>One folder.</strong> HTTP, TFTP and FTP each share the one folder you choose. Nothing outside it
+can be reached, whatever a visitor asks for.</li>
+<li><strong>Settings change only while stopped.</strong> While a server runs, its settings are greyed out
+under the line &quot;Stop the server to change its settings.&quot;</li>
+<li><strong>Changes must be saved.</strong> A change counts only after you click <strong>Save settings</strong>, the wide
+button at the bottom. Until then <strong>Not saved yet</strong> shows under it. If something is wrong,
+such as no folder chosen, the button is greyed out and a line above it says why.</li>
+<li><strong>Everything stops when ZavikTerm closes.</strong></li>
+</ul>
+<h2 id="if-a-server-will-not-start">If a server will not start</h2>
+<ul>
+<li><strong>Before it can start:</strong> on the card says what is still missing, such as a password.</li>
+<li>On Windows, the first time a server starts, Windows asks whether ZavikTerm may be reached
+from the network. Other machines cannot get in until you allow it.</li>
+<li>On Linux, an ordinary user may not use ports below 1024, and TFTP, FTP and Telnet start
+with such ports. Open <strong>Settings</strong> and choose a port of 1024 or above.</li>
+<li>A red line saying &quot;another program is already using it&quot; means the port is taken. Choose
+another.</li>
+<li>If a running server fails, <strong>Stopped on its own:</strong> gives the reason in red.</li>
+</ul>
+<h2 id="http">HTTP</h2>
+<p>Shares a folder with any web browser. It starts on port 8080. A visitor sees the folder as a
+page listing each file&#39;s name, size, date and type, and clicks a file to open it.</p>
+<p>Settings: <strong>Port</strong>, and <strong>Folder to share</strong> with a <strong>Choose…</strong> button.</p>
+<p>It is read-only: visitors cannot change anything. There is no password.</p>
+<h2 id="tftp">TFTP</h2>
+<p>A very simple way of moving files that switches and routers use for firmware and settings.
+It starts on port 69 and has no login.</p>
+<p>Settings: <strong>Port</strong>, <strong>Folder to share</strong> and <strong>Allow uploads</strong>. With the box empty, devices can
+only fetch files. With it ticked they can also send them, and a file sent under a name that
+already exists replaces the old one.</p>
+<h2 id="ftp">FTP</h2>
+<p>Shares a folder with a login. It starts on port 21.</p>
+<ul>
+<li><strong>Login name</strong> and <strong>Password</strong>. The name is <code>zavik</code> to begin with. It cannot be
+<code>anonymous</code> or <code>ftp</code>.</li>
+<li><strong>Allow anonymous logins (read-only)</strong> lets anyone on your network in without a password,
+to fetch files only.</li>
+<li><strong>Allow uploads</strong> lets the named login send, rename and delete files and make folders.
+Without it, everyone can only fetch.</li>
+<li><strong>Passive data ports (from – to)</strong> are extra ports FTP uses for the files themselves, 50000
+to 50100 to begin with. The range needs at least 10 ports and must not include the server&#39;s
+own port.</li>
+</ul>
+<p>FTP starts only when a password is set or anonymous logins are allowed. Three wrong passwords
+from one address shut it out for five minutes. A login left idle for ten minutes is ended.</p>
+<h2 id="telnet">Telnet</h2>
+<p>Gives another machine a command line on this computer: a shell like the one in a terminal
+tab, starting in your home folder. There is no shared folder here. Whoever logs in can do
+what you can do. It starts on port 23.</p>
+<p>Settings: <strong>Port</strong> and <strong>Password</strong>. Telnet will not start without a password. The visitor is
+asked for the password only, has 60 seconds to give it, and is cut off after three wrong
+answers. Typing <code>exit</code> ends the visit.</p>
+<p><strong>Connected now:</strong> lists who is logged in, each with a <strong>Disconnect</strong> button.</p>
+<h2 id="ftp-and-telnet-are-not-encrypted">FTP and Telnet are not encrypted</h2>
+<blockquote>
+<p><strong>Anyone on your network could read along.</strong> FTP and Telnet send the password and
+everything after it as plain text. Use them only on a network you trust, and stop them when
+you are done.</p>
+</blockquote>
+<p>The two passwords are kept in your operating system&#39;s own password store, never in a file.
+To change one, type a new one and save. <strong>Remove</strong> beside the box deletes it, after asking.
+They are also listed under <a href="settings-passwords.html">Saved passwords</a>.</p>
+<h2 id="more">More</h2>
+<ul>
+<li><a href="tool-portscan.html">Port scanner</a></li>
+<li><a href="tool-netscan.html">Network scanner</a></li>
+</ul>
+</article>
+<div class="site-steps"><a class="site-step site-step-previous" href="tool-keygen.html"><span>Previous</span>SSH key generator</a><a class="site-step site-step-next" href="tool-tunnels.html"><span>Next</span>SSH tunnels</a></div>
+</main>
+</div>
+</body>
+</html>
