@@ -32,6 +32,9 @@
   --color-ansi-bright-cyan: #67e8f9;
   --color-ansi-bright-white: #f8fafc;
   --color-tag-pink: #ec4899;
+  --color-orange: #f97316;
+  --color-orange-hi: #fdba74;
+  --color-red-deep: #b91c1c;
   --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
 }
